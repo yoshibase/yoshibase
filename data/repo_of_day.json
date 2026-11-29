@@ -1,5 +1,16 @@
 [
   {
+    "date": "Nov 29",
+    "flag": "flag-intl",
+    "cat": "zap",
+    "repo": "havenicec/google-qr-sms-helper",
+    "desc": "Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback.",
+    "lang": "JavaScript",
+    "stars": "7.6k",
+    "forks": "1.2k",
+    "stars_today": "+353"
+  },
+  {
     "date": "Nov 28",
     "flag": "flag-intl",
     "cat": "robot",
@@ -317,16 +328,5 @@
     "stars": "6.0k",
     "forks": "648",
     "stars_today": "+468"
-  },
-  {
-    "date": "Oct 30",
-    "flag": "flag-intl",
-    "cat": "ruler",
-    "repo": "xiaoyang111222/cn-math-taxonomy",
-    "desc": "数学（小学到高中）、英语（三年级到高中）、初中物理的知识图谱：1644 个知识点、2403 条先修边、6723 道题，对齐课标，附自适应前置诊断。",
-    "lang": "Python",
-    "stars": "5.3k",
-    "forks": "1.3k",
-    "stars_today": "+357"
   }
 ]
