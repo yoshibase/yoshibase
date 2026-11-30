@@ -1,7 +1,6 @@
 <img src="assets/generated/board-header.svg" width="100%" alt="Hasan Ozdemir — Product Engineer. Focus: AI/ML, automation, knowledge management, data processing.">
 
 <br>
-<!-- profile:active -->
 
 <div align="center">
 
@@ -20,13 +19,13 @@
 <br>
 
 <!--TRENDING_START-->
-<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/ersinkoc/phonebox"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 ersinkoc/phonebox: +644 stars since yesterday, 8.4k total. Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates f"></a><a href="https://github.com/ccch1mneyyy/dsh-Go"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 ccch1mneyyy/dsh-Go: +626 stars since yesterday, 34.1k total. dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"></a><a href="https://github.com/4lwayz/portwatch-vi"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 4lwayz/portwatch-vi: +507 stars since yesterday, 7.4k total. Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily."></a>
+<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/trustno1-coder/VIctory-NVIDIA"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 trustno1-coder/VIctory-NVIDIA: +2.4k stars since yesterday, 9.7k total. VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS"></a><a href="https://github.com/ersinkoc/phonebox"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 ersinkoc/phonebox: +636 stars since yesterday, 9.1k total. Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates f"></a><a href="https://github.com/ccch1mneyyy/dsh-Go"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 ccch1mneyyy/dsh-Go: +632 stars since yesterday, 34.7k total. dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"></a>
 <!--TRENDING_END-->
 
 <br>
 
 <!--REPO_OF_DAY_START-->
-<a href="https://github.com/havenicec/google-qr-sms-helper"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: havenicec/google-qr-sms-helper — Chrome Extension (MV3) to switch Google&#x27;s mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile &amp; [3,null,4] RPC fallba"></a>
+<a href="https://github.com/ersinkoc/phonebox"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: ersinkoc/phonebox — Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI"></a>
 
 <details>
 <summary><b>Departure log</b> · 30 picks over the last 30 days</summary>
@@ -34,6 +33,7 @@
 
 | Date | Repository | Language | Stars | Gained |
 |:--|:--|:--|--:|--:|
+| Nov 30 | [**ersinkoc/phonebox**](https://github.com/ersinkoc/phonebox)<br><sub>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Li…</sub> | JavaScript | 9.1k | +636 |
 | Nov 29 | [**havenicec/google-qr-sms-helper**](https://github.com/havenicec/google-qr-sms-helper)<br><sub>Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-dig…</sub> | JavaScript | 7.6k | +353 |
 | Nov 28 | [**XinaTian/MROffice**](https://github.com/XinaTian/MROffice)<br><sub>MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documen…</sub> | TypeScript | 5.2k | +445 |
 | Nov 27 | [**anefzaoui/misterdownloadmanager**](https://github.com/anefzaoui/misterdownloadmanager)<br><sub>misterdownloadmanager: The ultimate open-source, clean-room download manager written from scrat…</sub> | Rust | 18.6k | +373 |
@@ -63,7 +63,6 @@
 | Nov 3 | [**deepseek-ai/dsh-superagent-prototype**](https://github.com/deepseek-ai/dsh-superagent-prototype)<br><sub>Towards a More Autonomous Agent System</sub> | TypeScript | 14.1k | +5.1k |
 | Nov 2 | [**yetone/magpie**](https://github.com/yetone/magpie)<br><sub>Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.</sub> | Go | 27.8k | +762 |
 | Nov 1 | [**Zagitta/gpu-unlock**](https://github.com/Zagitta/gpu-unlock)<br><sub>Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF…</sub> | C | 13.9k | +362 |
-| Oct 31 | [**HeyPuter/everything**](https://github.com/HeyPuter/everything)<br><sub>We're rebuilding and open-sourcing the world’s software from scratch.</sub> | JavaScript | 6.0k | +468 |
 
 </details>
 <!--REPO_OF_DAY_END-->
@@ -86,5 +85,5 @@ GitHub has no trending API, so this page measures velocity itself. Every night a
 <img src="assets/generated/board-footer.svg" width="100%" alt="yoshibase — rebuilt nightly by GitHub Actions">
 
 <!--SYNCED_AT_START-->
-<!-- synced: 2026-11-29 05:20 UTC -->
+<!-- synced: 2026-11-30 05:54 UTC -->
 <!--SYNCED_AT_END-->
