@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 2",
+    "flag": "flag-intl",
+    "cat": "package",
+    "repo": "Eynnzerr/TelemetryCleaner",
+    "desc": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+    "lang": "Kotlin",
+    "stars": "5.1k",
+    "forks": "314",
+    "stars_today": "+376"
+  },
+  {
     "date": "Dec 1",
     "flag": "flag-us",
     "cat": "zap",
@@ -317,16 +328,5 @@
     "stars": "14.1k",
     "forks": "1.5k",
     "stars_today": "+5.1k"
-  },
-  {
-    "date": "Nov 2",
-    "flag": "flag-cn",
-    "cat": "brain",
-    "repo": "yetone/magpie",
-    "desc": "Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",
-    "lang": "Go",
-    "stars": "27.8k",
-    "forks": "2.4k",
-    "stars_today": "+762"
   }
 ]

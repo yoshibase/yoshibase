@@ -1,13 +1,12 @@
 <img src="assets/generated/board-header.svg" width="100%" alt="Hasan Ozdemir — Product Engineer. Focus: AI/ML, automation, knowledge management, data processing.">
 
 <br>
-<!-- profile:active -->
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/oz1127"><img src="assets/generated/button-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
-<a href="https://github.com/yoshibase?tab=repositories"><img src="assets/generated/button-repositories.svg" height="40" alt="Repositories"></a>
 <a href="https://github.com/yoshibase"><img src="assets/generated/button-github.svg" height="40" alt="GitHub"></a>&nbsp;
+<a href="https://github.com/yoshibase?tab=repositories"><img src="assets/generated/button-repositories.svg" height="40" alt="Repositories"></a>
 
 <br>
 
@@ -20,13 +19,13 @@
 <br>
 
 <!--TRENDING_START-->
-<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/trustno1-coder/VIctory-NVIDIA"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 trustno1-coder/VIctory-NVIDIA: +1.5k stars since yesterday, 11.3k total. VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS"></a><a href="https://github.com/ccch1mneyyy/dsh-Go"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 ccch1mneyyy/dsh-Go: +1.2k stars since yesterday, 35.9k total. dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"></a><a href="https://github.com/heydamir/unslop"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 heydamir/unslop: +975 stars since yesterday, 24.6k total. A Claude skill that turns vibecoded, AI-looking UI into a designed interface"></a>
+<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/ccch1mneyyy/dsh-Go"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 ccch1mneyyy/dsh-Go: +979 stars since yesterday, 36.9k total. dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"></a><a href="https://github.com/ersinkoc/phonebox"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 ersinkoc/phonebox: +862 stars since yesterday, 10.6k total. Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates f"></a><a href="https://github.com/janestreet/agent_skills"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 janestreet/agent_skills: +839 stars since yesterday, 14.1k total. Agent skills"></a>
 <!--TRENDING_END-->
 
 <br>
 
 <!--REPO_OF_DAY_START-->
-<a href="https://github.com/patch-gg/pixelfx"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: patch-gg/pixelfx — 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own."></a>
+<a href="https://github.com/Eynnzerr/TelemetryCleaner"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: Eynnzerr/TelemetryCleaner — 基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块"></a>
 
 <details>
 <summary><b>Departure log</b> · 30 picks over the last 30 days</summary>
@@ -34,6 +33,7 @@
 
 | Date | Repository | Language | Stars | Gained |
 |:--|:--|:--|--:|--:|
+| Dec 2 | [**Eynnzerr/TelemetryCleaner**](https://github.com/Eynnzerr/TelemetryCleaner)<br><sub>基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块</sub> | Kotlin | 5.1k | +376 |
 | Dec 1 | [**patch-gg/pixelfx**](https://github.com/patch-gg/pixelfx)<br><sub>244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your o…</sub> | JavaScript | 10.3k | +317 |
 | Nov 30 | [**ersinkoc/phonebox**](https://github.com/ersinkoc/phonebox)<br><sub>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Li…</sub> | JavaScript | 9.1k | +636 |
 | Nov 29 | [**havenicec/google-qr-sms-helper**](https://github.com/havenicec/google-qr-sms-helper)<br><sub>Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-dig…</sub> | JavaScript | 7.6k | +353 |
@@ -63,7 +63,6 @@
 | Nov 5 | [**heydamir/unslop**](https://github.com/heydamir/unslop)<br><sub>A Claude skill that turns vibecoded, AI-looking UI into a designed interface</sub> | JavaScript | 8.8k | +1.1k |
 | Nov 4 | [**ccch1mneyyy/dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go)<br><sub>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</sub> | Dart | 8.0k | +1.8k |
 | Nov 3 | [**deepseek-ai/dsh-superagent-prototype**](https://github.com/deepseek-ai/dsh-superagent-prototype)<br><sub>Towards a More Autonomous Agent System</sub> | TypeScript | 14.1k | +5.1k |
-| Nov 2 | [**yetone/magpie**](https://github.com/yetone/magpie)<br><sub>Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.</sub> | Go | 27.8k | +762 |
 
 </details>
 <!--REPO_OF_DAY_END-->
@@ -86,5 +85,5 @@ GitHub has no trending API, so this page measures velocity itself. Every night a
 <img src="assets/generated/board-footer.svg" width="100%" alt="yoshibase — rebuilt nightly by GitHub Actions">
 
 <!--SYNCED_AT_START-->
-<!-- synced: 2026-12-01 13:58 UTC -->
+<!-- synced: 2026-12-02 19:53 UTC -->
 <!--SYNCED_AT_END-->
