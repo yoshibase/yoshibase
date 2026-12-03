@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 3",
+    "flag": "flag-intl",
+    "cat": "package",
+    "repo": "QuixiAI/nvdriver",
+    "desc": "",
+    "lang": "Rust",
+    "stars": "6.3k",
+    "forks": "818",
+    "stars_today": "+843"
+  },
+  {
     "date": "Dec 2",
     "flag": "flag-intl",
     "cat": "package",
@@ -317,16 +328,5 @@
     "stars": "8.0k",
     "forks": "379",
     "stars_today": "+1.8k"
-  },
-  {
-    "date": "Nov 3",
-    "flag": "flag-intl",
-    "cat": "robot",
-    "repo": "deepseek-ai/dsh-superagent-prototype",
-    "desc": "Towards a More Autonomous Agent System",
-    "lang": "TypeScript",
-    "stars": "14.1k",
-    "forks": "1.5k",
-    "stars_today": "+5.1k"
   }
 ]
