@@ -1,7 +1,6 @@
 <img src="assets/generated/board-header.svg" width="100%" alt="Hasan Ozdemir — Product Engineer. Focus: AI/ML, automation, knowledge management, data processing.">
 
 <br>
-<!-- profile:active -->
 
 <div align="center">
 
@@ -20,13 +19,13 @@
 <br>
 
 <!--TRENDING_START-->
-<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/janestreet/agent_skills"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 janestreet/agent_skills: +1.2k stars since yesterday, 15.3k total. Agent skills"></a><a href="https://github.com/QuixiAI/nvdriver"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 QuixiAI/nvdriver: +843 stars since yesterday, 6.3k total."></a><a href="https://github.com/ersinkoc/phonebox"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 ersinkoc/phonebox: +763 stars since yesterday, 11.4k total. Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates f"></a>
+<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/wrong-nebula/forma"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 wrong-nebula/forma: +1.8k stars since yesterday, 6.7k total. A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"></a><a href="https://github.com/EL4CTEO/fast-anything"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 EL4CTEO/fast-anything: +475 stars since yesterday, 6.2k total. Don&#x27;t rewrite it in Rust. Rewrite the 5% that&#x27;s slow: profile your app, port the hot functions with your coding agent, prove they behave the"></a><a href="https://github.com/qybaihe/bla"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 qybaihe/bla: +452 stars since yesterday, 8.0k total. 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server &amp; CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Bin"></a>
 <!--TRENDING_END-->
 
 <br>
 
 <!--REPO_OF_DAY_START-->
-<a href="https://github.com/QuixiAI/nvdriver"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: QuixiAI/nvdriver"></a>
+<a href="https://github.com/l0ng-ai/openidea"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: l0ng-ai/openidea — The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, ter"></a>
 
 <details>
 <summary><b>Departure log</b> · 30 picks over the last 30 days</summary>
@@ -34,6 +33,7 @@
 
 | Date | Repository | Language | Stars | Gained |
 |:--|:--|:--|--:|--:|
+| Dec 4 | [**l0ng-ai/openidea**](https://github.com/l0ng-ai/openidea)<br><sub>The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhe…</sub> | TypeScript | 12.6k | +258 |
 | Dec 3 | [**QuixiAI/nvdriver**](https://github.com/QuixiAI/nvdriver) | Rust | 6.3k | +843 |
 | Dec 2 | [**Eynnzerr/TelemetryCleaner**](https://github.com/Eynnzerr/TelemetryCleaner)<br><sub>基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块</sub> | Kotlin | 5.1k | +376 |
 | Dec 1 | [**patch-gg/pixelfx**](https://github.com/patch-gg/pixelfx)<br><sub>244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your o…</sub> | JavaScript | 10.3k | +317 |
@@ -63,7 +63,6 @@
 | Nov 7 | [**Niko1221/Strata**](https://github.com/Niko1221/Strata)<br><sub>Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata infe…</sub> | C++ | 41.1k | +465 |
 | Nov 6 | [**pengchujin/aerial-tv**](https://github.com/pengchujin/aerial-tv)<br><sub>给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and…</sub> | Kotlin | 10.0k | +353 |
 | Nov 5 | [**heydamir/unslop**](https://github.com/heydamir/unslop)<br><sub>A Claude skill that turns vibecoded, AI-looking UI into a designed interface</sub> | JavaScript | 8.8k | +1.1k |
-| Nov 4 | [**ccch1mneyyy/dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go)<br><sub>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</sub> | Dart | 8.0k | +1.8k |
 
 </details>
 <!--REPO_OF_DAY_END-->
@@ -85,7 +84,6 @@ GitHub has no trending API, so this page measures velocity itself. Every night a
 
 <img src="assets/generated/board-footer.svg" width="100%" alt="yoshibase — rebuilt nightly by GitHub Actions">
 
-<!-- refreshed daily -->
 <!--SYNCED_AT_START-->
-<!-- synced: 2026-12-03 23:28 UTC -->
+<!-- synced: 2026-12-04 12:43 UTC -->
 <!--SYNCED_AT_END-->

@@ -1,32 +1,32 @@
 [
   {
     "flag": "flag-intl",
-    "cat": "brain",
-    "repo": "janestreet/agent_skills",
-    "desc": "Agent skills",
-    "lang": null,
-    "stars": "15.3k",
-    "forks": "1.0k",
-    "stars_today": "+1.2k"
+    "cat": "robot",
+    "repo": "wrong-nebula/forma",
+    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "lang": "Rust",
+    "stars": "6.7k",
+    "forks": "542",
+    "stars_today": "+1.8k"
   },
   {
     "flag": "flag-intl",
-    "cat": "package",
-    "repo": "QuixiAI/nvdriver",
-    "desc": "",
+    "cat": "brain",
+    "repo": "EL4CTEO/fast-anything",
+    "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
     "lang": "Rust",
-    "stars": "6.3k",
-    "forks": "818",
-    "stars_today": "+843"
+    "stars": "6.2k",
+    "forks": "491",
+    "stars_today": "+475"
   },
   {
     "flag": "flag-intl",
     "cat": "robot",
-    "repo": "ersinkoc/phonebox",
-    "desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-    "lang": "JavaScript",
-    "stars": "11.4k",
-    "forks": "1.1k",
-    "stars_today": "+763"
+    "repo": "qybaihe/bla",
+    "desc": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+    "lang": "TypeScript",
+    "stars": "8.0k",
+    "forks": "973",
+    "stars_today": "+452"
   }
 ]
