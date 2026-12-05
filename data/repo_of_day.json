@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 5",
+    "flag": "flag-intl",
+    "cat": "snake",
+    "repo": "erkamyaman/rust-anything",
+    "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+    "lang": "Rust",
+    "stars": "14.1k",
+    "forks": "1.2k",
+    "stars_today": "+458"
+  },
+  {
     "date": "Dec 4",
     "flag": "flag-intl",
     "cat": "robot",
@@ -317,16 +328,5 @@
     "stars": "10.0k",
     "forks": "851",
     "stars_today": "+353"
-  },
-  {
-    "date": "Nov 5",
-    "flag": "flag-intl",
-    "cat": "robot",
-    "repo": "heydamir/unslop",
-    "desc": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-    "lang": "JavaScript",
-    "stars": "8.8k",
-    "forks": "437",
-    "stars_today": "+1.1k"
   }
 ]

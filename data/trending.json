@@ -5,28 +5,28 @@
     "repo": "wrong-nebula/forma",
     "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "lang": "Rust",
-    "stars": "6.7k",
-    "forks": "542",
-    "stars_today": "+1.8k"
+    "stars": "8.1k",
+    "forks": "658",
+    "stars_today": "+1.4k"
   },
   {
     "flag": "flag-intl",
     "cat": "brain",
-    "repo": "EL4CTEO/fast-anything",
-    "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-    "lang": "Rust",
-    "stars": "6.2k",
-    "forks": "491",
-    "stars_today": "+475"
+    "repo": "janestreet/agent_skills",
+    "desc": "Agent skills",
+    "lang": null,
+    "stars": "16.1k",
+    "forks": "1.1k",
+    "stars_today": "+614"
   },
   {
     "flag": "flag-intl",
-    "cat": "robot",
-    "repo": "qybaihe/bla",
-    "desc": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
-    "lang": "TypeScript",
-    "stars": "8.0k",
-    "forks": "973",
-    "stars_today": "+452"
+    "cat": "snake",
+    "repo": "erkamyaman/rust-anything",
+    "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+    "lang": "Rust",
+    "stars": "14.1k",
+    "forks": "1.2k",
+    "stars_today": "+458"
   }
 ]
