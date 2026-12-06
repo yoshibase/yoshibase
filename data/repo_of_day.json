@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 6",
+    "flag": "flag-intl",
+    "cat": "brain",
+    "repo": "janestreet/agent_skills",
+    "desc": "Agent skills",
+    "lang": null,
+    "stars": "16.8k",
+    "forks": "1.1k",
+    "stars_today": "+649"
+  },
+  {
     "date": "Dec 5",
     "flag": "flag-intl",
     "cat": "snake",
@@ -317,16 +328,5 @@
     "stars": "41.1k",
     "forks": "4.5k",
     "stars_today": "+465"
-  },
-  {
-    "date": "Nov 6",
-    "flag": "flag-intl",
-    "cat": "package",
-    "repo": "pengchujin/aerial-tv",
-    "desc": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
-    "lang": "Kotlin",
-    "stars": "10.0k",
-    "forks": "851",
-    "stars_today": "+353"
   }
 ]

@@ -4,8 +4,8 @@
 
 <div align="center">
 
-<a href="https://github.com/yoshibase"><img src="assets/generated/button-github.svg" height="40" alt="GitHub"></a>&nbsp;
 <a href="https://www.linkedin.com/in/oz1127"><img src="assets/generated/button-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
+<a href="https://github.com/yoshibase"><img src="assets/generated/button-github.svg" height="40" alt="GitHub"></a>&nbsp;
 <a href="https://github.com/yoshibase?tab=repositories"><img src="assets/generated/button-repositories.svg" height="40" alt="Repositories"></a>
 
 <br>
@@ -19,13 +19,13 @@
 <br>
 
 <!--TRENDING_START-->
-<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/wrong-nebula/forma"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 wrong-nebula/forma: +1.4k stars since yesterday, 8.1k total. A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"></a><a href="https://github.com/janestreet/agent_skills"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 janestreet/agent_skills: +614 stars since yesterday, 16.1k total. Agent skills"></a><a href="https://github.com/erkamyaman/rust-anything"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 erkamyaman/rust-anything: +458 stars since yesterday, 14.1k total. Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, J"></a>
+<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/wrong-nebula/forma"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 wrong-nebula/forma: +2.1k stars since yesterday, 10.1k total. A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"></a><a href="https://github.com/ccch1mneyyy/dsh-Go"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 ccch1mneyyy/dsh-Go: +700 stars since yesterday, 39.1k total. dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"></a><a href="https://github.com/janestreet/agent_skills"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 janestreet/agent_skills: +649 stars since yesterday, 16.8k total. Agent skills"></a>
 <!--TRENDING_END-->
 
 <br>
 
 <!--REPO_OF_DAY_START-->
-<a href="https://github.com/erkamyaman/rust-anything"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: erkamyaman/rust-anything — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kot"></a>
+<a href="https://github.com/janestreet/agent_skills"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: janestreet/agent_skills — Agent skills"></a>
 
 <details>
 <summary><b>Departure log</b> · 30 picks over the last 30 days</summary>
@@ -33,6 +33,7 @@
 
 | Date | Repository | Language | Stars | Gained |
 |:--|:--|:--|--:|--:|
+| Dec 6 | [**janestreet/agent\_skills**](https://github.com/janestreet/agent_skills)<br><sub>Agent skills</sub> | — | 16.8k | +649 |
 | Dec 5 | [**erkamyaman/rust-anything**](https://github.com/erkamyaman/rust-anything)<br><sub>Rewrite your app in Rust, piece by piece, checked against the original at every step. Works wit…</sub> | Rust | 14.1k | +458 |
 | Dec 4 | [**l0ng-ai/openidea**](https://github.com/l0ng-ai/openidea)<br><sub>The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhe…</sub> | TypeScript | 12.6k | +258 |
 | Dec 3 | [**QuixiAI/nvdriver**](https://github.com/QuixiAI/nvdriver) | Rust | 6.3k | +843 |
@@ -62,7 +63,6 @@
 | Nov 9 | [**storytold/craft-anything**](https://github.com/storytold/craft-anything)<br><sub>Craft Anything: understand how any software works, and craft your own.</sub> | Rust | 23.0k | +2.1k |
 | Nov 8 | [**tangency-labs/solidcraft**](https://github.com/tangency-labs/solidcraft)<br><sub>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and…</sub> | Rust | 14.8k | +277 |
 | Nov 7 | [**Niko1221/Strata**](https://github.com/Niko1221/Strata)<br><sub>Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata infe…</sub> | C++ | 41.1k | +465 |
-| Nov 6 | [**pengchujin/aerial-tv**](https://github.com/pengchujin/aerial-tv)<br><sub>给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and…</sub> | Kotlin | 10.0k | +353 |
 
 </details>
 <!--REPO_OF_DAY_END-->
@@ -84,7 +84,6 @@ GitHub has no trending API, so this page measures velocity itself. Every night a
 
 <img src="assets/generated/board-footer.svg" width="100%" alt="yoshibase — rebuilt nightly by GitHub Actions">
 
-<!-- refreshed daily -->
 <!--SYNCED_AT_START-->
-<!-- synced: 2026-12-05 05:49 UTC -->
+<!-- synced: 2026-12-06 05:34 UTC -->
 <!--SYNCED_AT_END-->
