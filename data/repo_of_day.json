@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 7",
+    "flag": "flag-intl",
+    "cat": "blue-circle",
+    "repo": "VUILabsAI/Luna-Translator",
+    "desc": "Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
+    "lang": "TypeScript",
+    "stars": "5.2k",
+    "forks": "40",
+    "stars_today": "+587"
+  },
+  {
     "date": "Dec 6",
     "flag": "flag-intl",
     "cat": "brain",
@@ -317,16 +328,5 @@
     "stars": "14.8k",
     "forks": "2.0k",
     "stars_today": "+277"
-  },
-  {
-    "date": "Nov 7",
-    "flag": "flag-intl",
-    "cat": "plug",
-    "repo": "Niko1221/Strata",
-    "desc": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
-    "lang": "C++",
-    "stars": "41.1k",
-    "forks": "4.5k",
-    "stars_today": "+465"
   }
 ]

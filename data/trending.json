@@ -5,9 +5,9 @@
     "repo": "wrong-nebula/forma",
     "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "lang": "Rust",
-    "stars": "10.1k",
-    "forks": "805",
-    "stars_today": "+2.1k"
+    "stars": "11.6k",
+    "forks": "944",
+    "stars_today": "+1.5k"
   },
   {
     "flag": "flag-intl",
@@ -15,18 +15,18 @@
     "repo": "ccch1mneyyy/dsh-Go",
     "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "lang": "Dart",
-    "stars": "39.1k",
+    "stars": "39.8k",
     "forks": "1.9k",
-    "stars_today": "+700"
+    "stars_today": "+699"
   },
   {
     "flag": "flag-intl",
-    "cat": "brain",
-    "repo": "janestreet/agent_skills",
-    "desc": "Agent skills",
-    "lang": null,
-    "stars": "16.8k",
-    "forks": "1.1k",
-    "stars_today": "+649"
+    "cat": "robot",
+    "repo": "ersinkoc/phonebox",
+    "desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+    "lang": "JavaScript",
+    "stars": "13.2k",
+    "forks": "1.3k",
+    "stars_today": "+690"
   }
 ]
