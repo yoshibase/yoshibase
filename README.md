@@ -1,7 +1,6 @@
 <img src="assets/generated/board-header.svg" width="100%" alt="Hasan Ozdemir — Product Engineer. Focus: AI/ML, automation, knowledge management, data processing.">
 
 <br>
-<!-- profile:active -->
 
 <div align="center">
 
@@ -20,13 +19,13 @@
 <br>
 
 <!--TRENDING_START-->
-<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/wrong-nebula/forma"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 wrong-nebula/forma: +1.5k stars since yesterday, 11.6k total. A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"></a><a href="https://github.com/ccch1mneyyy/dsh-Go"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 ccch1mneyyy/dsh-Go: +699 stars since yesterday, 39.8k total. dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"></a><a href="https://github.com/ersinkoc/phonebox"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 ersinkoc/phonebox: +690 stars since yesterday, 13.2k total. Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates f"></a>
+<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/larpcity/larp"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 larpcity/larp: +3.7k stars since yesterday, 10.3k total. larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets"></a><a href="https://github.com/ccch1mneyyy/dsh-Go"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 ccch1mneyyy/dsh-Go: +797 stars since yesterday, 40.6k total. dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"></a><a href="https://github.com/ersinkoc/phonebox"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 ersinkoc/phonebox: +647 stars since yesterday, 13.9k total. Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates f"></a>
 <!--TRENDING_END-->
 
 <br>
 
 <!--REPO_OF_DAY_START-->
-<a href="https://github.com/VUILabsAI/Luna-Translator"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: VUILabsAI/Luna-Translator — Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API."></a>
+<a href="https://github.com/DeadInternetStudios/100x-engineer-skill"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: DeadInternetStudios/100x-engineer-skill — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"></a>
 
 <details>
 <summary><b>Departure log</b> · 30 picks over the last 30 days</summary>
@@ -34,6 +33,7 @@
 
 | Date | Repository | Language | Stars | Gained |
 |:--|:--|:--|--:|--:|
+| Dec 8 | [**DeadInternetStudios/100x-engineer-skill**](https://github.com/DeadInternetStudios/100x-engineer-skill)<br><sub>100x is a skill by a former Cursor engineer that turns prompts into formally verified, producti…</sub> | JavaScript | 5.4k | +478 |
 | Dec 7 | [**VUILabsAI/Luna-Translator**](https://github.com/VUILabsAI/Luna-Translator)<br><sub>Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web…</sub> | TypeScript | 5.2k | +587 |
 | Dec 6 | [**janestreet/agent\_skills**](https://github.com/janestreet/agent_skills)<br><sub>Agent skills</sub> | — | 16.8k | +649 |
 | Dec 5 | [**erkamyaman/rust-anything**](https://github.com/erkamyaman/rust-anything)<br><sub>Rewrite your app in Rust, piece by piece, checked against the original at every step. Works wit…</sub> | Rust | 14.1k | +458 |
@@ -63,7 +63,6 @@
 | Nov 11 | [**JuneYaooo/rea-video**](https://github.com/JuneYaooo/rea-video)<br><sub>Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it…</sub> | Python | 6.5k | +799 |
 | Nov 10 | [**anomalyco/rune**](https://github.com/anomalyco/rune)<br><sub>Rune: Native UI framework</sub> | Rust | 6.0k | +655 |
 | Nov 9 | [**storytold/craft-anything**](https://github.com/storytold/craft-anything)<br><sub>Craft Anything: understand how any software works, and craft your own.</sub> | Rust | 23.0k | +2.1k |
-| Nov 8 | [**tangency-labs/solidcraft**](https://github.com/tangency-labs/solidcraft)<br><sub>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and…</sub> | Rust | 14.8k | +277 |
 
 </details>
 <!--REPO_OF_DAY_END-->
@@ -86,5 +85,5 @@ GitHub has no trending API, so this page measures velocity itself. Every night a
 <img src="assets/generated/board-footer.svg" width="100%" alt="yoshibase — rebuilt nightly by GitHub Actions">
 
 <!--SYNCED_AT_START-->
-<!-- synced: 2026-12-07 05:56 UTC -->
+<!-- synced: 2026-12-08 09:37 UTC -->
 <!--SYNCED_AT_END-->

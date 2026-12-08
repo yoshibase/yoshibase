@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 8",
+    "flag": "flag-us",
+    "cat": "zap",
+    "repo": "DeadInternetStudios/100x-engineer-skill",
+    "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "lang": "JavaScript",
+    "stars": "5.4k",
+    "forks": "473",
+    "stars_today": "+478"
+  },
+  {
     "date": "Dec 7",
     "flag": "flag-intl",
     "cat": "blue-circle",
@@ -317,16 +328,5 @@
     "stars": "23.0k",
     "forks": "4.6k",
     "stars_today": "+2.1k"
-  },
-  {
-    "date": "Nov 8",
-    "flag": "flag-intl",
-    "cat": "crab",
-    "repo": "tangency-labs/solidcraft",
-    "desc": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
-    "lang": "Rust",
-    "stars": "14.8k",
-    "forks": "2.0k",
-    "stars_today": "+277"
   }
 ]

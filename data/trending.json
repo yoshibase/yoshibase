@@ -1,13 +1,13 @@
 [
   {
     "flag": "flag-intl",
-    "cat": "robot",
-    "repo": "wrong-nebula/forma",
-    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-    "lang": "Rust",
-    "stars": "11.6k",
-    "forks": "944",
-    "stars_today": "+1.5k"
+    "cat": "zap",
+    "repo": "larpcity/larp",
+    "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "lang": "HLSL",
+    "stars": "10.3k",
+    "forks": "1.8k",
+    "stars_today": "+3.7k"
   },
   {
     "flag": "flag-intl",
@@ -15,9 +15,9 @@
     "repo": "ccch1mneyyy/dsh-Go",
     "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "lang": "Dart",
-    "stars": "39.8k",
+    "stars": "40.6k",
     "forks": "1.9k",
-    "stars_today": "+699"
+    "stars_today": "+797"
   },
   {
     "flag": "flag-intl",
@@ -25,8 +25,8 @@
     "repo": "ersinkoc/phonebox",
     "desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
     "lang": "JavaScript",
-    "stars": "13.2k",
-    "forks": "1.3k",
-    "stars_today": "+690"
+    "stars": "13.9k",
+    "forks": "1.4k",
+    "stars_today": "+647"
   }
 ]
