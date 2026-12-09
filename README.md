@@ -1,12 +1,11 @@
 <img src="assets/generated/board-header.svg" width="100%" alt="Hasan Ozdemir — Product Engineer. Focus: AI/ML, automation, knowledge management, data processing.">
 
 <br>
-<!-- profile:active -->
 
 <div align="center">
 
-<a href="https://github.com/yoshibase"><img src="assets/generated/button-github.svg" height="40" alt="GitHub"></a>&nbsp;
 <a href="https://www.linkedin.com/in/oz1127"><img src="assets/generated/button-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
+<a href="https://github.com/yoshibase"><img src="assets/generated/button-github.svg" height="40" alt="GitHub"></a>&nbsp;
 <a href="https://github.com/yoshibase?tab=repositories"><img src="assets/generated/button-repositories.svg" height="40" alt="Repositories"></a>
 
 <br>
@@ -20,13 +19,13 @@
 <br>
 
 <!--TRENDING_START-->
-<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/larpcity/larp"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 larpcity/larp: +3.7k stars since yesterday, 10.3k total. larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets"></a><a href="https://github.com/ccch1mneyyy/dsh-Go"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 ccch1mneyyy/dsh-Go: +797 stars since yesterday, 40.6k total. dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"></a><a href="https://github.com/ersinkoc/phonebox"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 ersinkoc/phonebox: +647 stars since yesterday, 13.9k total. Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates f"></a>
+<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/larpcity/larp"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 larpcity/larp: +2.6k stars since yesterday, 12.9k total. larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets"></a><a href="https://github.com/microsoft/FreeHand"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 microsoft/FreeHand: +1.9k stars since yesterday, 8.8k total. An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter"></a><a href="https://github.com/Koimsurai/Arke"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 Koimsurai/Arke: +1.3k stars since yesterday, 6.3k total. A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI."></a>
 <!--TRENDING_END-->
 
 <br>
 
 <!--REPO_OF_DAY_START-->
-<a href="https://github.com/DeadInternetStudios/100x-engineer-skill"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: DeadInternetStudios/100x-engineer-skill — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"></a>
+<a href="https://github.com/larpcity/larp"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: larpcity/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."></a>
 
 <details>
 <summary><b>Departure log</b> · 30 picks over the last 30 days</summary>
@@ -34,6 +33,7 @@
 
 | Date | Repository | Language | Stars | Gained |
 |:--|:--|:--|--:|--:|
+| Dec 9 | [**larpcity/larp**](https://github.com/larpcity/larp)<br><sub>larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (co…</sub> | HLSL | 12.9k | +2.6k |
 | Dec 8 | [**DeadInternetStudios/100x-engineer-skill**](https://github.com/DeadInternetStudios/100x-engineer-skill)<br><sub>100x is a skill by a former Cursor engineer that turns prompts into formally verified, producti…</sub> | JavaScript | 5.4k | +478 |
 | Dec 7 | [**VUILabsAI/Luna-Translator**](https://github.com/VUILabsAI/Luna-Translator)<br><sub>Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web…</sub> | TypeScript | 5.2k | +587 |
 | Dec 6 | [**janestreet/agent\_skills**](https://github.com/janestreet/agent_skills)<br><sub>Agent skills</sub> | — | 16.8k | +649 |
@@ -63,7 +63,6 @@
 | Nov 12 | [**NotRexed/Hookshot**](https://github.com/NotRexed/Hookshot)<br><sub>A Native Recompilation Of The Legend Of Zelda: Ocarina Of Time Nintendo Switch 2 Remake</sub> | C++ | 8.0k | +1.3k |
 | Nov 11 | [**JuneYaooo/rea-video**](https://github.com/JuneYaooo/rea-video)<br><sub>Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it…</sub> | Python | 6.5k | +799 |
 | Nov 10 | [**anomalyco/rune**](https://github.com/anomalyco/rune)<br><sub>Rune: Native UI framework</sub> | Rust | 6.0k | +655 |
-| Nov 9 | [**storytold/craft-anything**](https://github.com/storytold/craft-anything)<br><sub>Craft Anything: understand how any software works, and craft your own.</sub> | Rust | 23.0k | +2.1k |
 
 </details>
 <!--REPO_OF_DAY_END-->
@@ -86,5 +85,5 @@ GitHub has no trending API, so this page measures velocity itself. Every night a
 <img src="assets/generated/board-footer.svg" width="100%" alt="yoshibase — rebuilt nightly by GitHub Actions">
 
 <!--SYNCED_AT_START-->
-<!-- synced: 2026-12-08 09:37 UTC -->
+<!-- synced: 2026-12-09 09:19 UTC -->
 <!--SYNCED_AT_END-->
