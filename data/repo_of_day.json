@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 10",
+    "flag": "flag-intl",
+    "cat": "mobile",
+    "repo": "mxhm11cr/WSM",
+    "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "lang": "C++",
+    "stars": "6.8k",
+    "forks": "443",
+    "stars_today": "+652"
+  },
+  {
     "date": "Dec 9",
     "flag": "flag-intl",
     "cat": "zap",
@@ -317,16 +328,5 @@
     "stars": "6.5k",
     "forks": "934",
     "stars_today": "+799"
-  },
-  {
-    "date": "Nov 10",
-    "flag": "flag-intl",
-    "cat": "palette",
-    "repo": "anomalyco/rune",
-    "desc": "Rune: Native UI framework",
-    "lang": "Rust",
-    "stars": "6.0k",
-    "forks": "194",
-    "stars_today": "+655"
   }
 ]
