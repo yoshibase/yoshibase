@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 11",
+    "flag": "flag-intl",
+    "cat": "brain",
+    "repo": "microsoft/FreeHand",
+    "desc": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+    "lang": "Python",
+    "stars": "10.2k",
+    "forks": "767",
+    "stars_today": "+651"
+  },
+  {
     "date": "Dec 10",
     "flag": "flag-intl",
     "cat": "mobile",
@@ -317,16 +328,5 @@
     "stars": "8.0k",
     "forks": "722",
     "stars_today": "+1.3k"
-  },
-  {
-    "date": "Nov 11",
-    "flag": "flag-intl",
-    "cat": "robot",
-    "repo": "JuneYaooo/rea-video",
-    "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻。",
-    "lang": "Python",
-    "stars": "6.5k",
-    "forks": "934",
-    "stars_today": "+799"
   }
 ]

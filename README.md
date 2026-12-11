@@ -19,13 +19,13 @@
 <br>
 
 <!--TRENDING_START-->
-<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/larpcity/larp"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 larpcity/larp: +2.2k stars since yesterday, 15.1k total. larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets"></a><a href="https://github.com/wrong-nebula/sculta"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 wrong-nebula/sculta: +2.2k stars since yesterday, 16.7k total. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"></a><a href="https://github.com/Koimsurai/Arke"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 Koimsurai/Arke: +1.3k stars since yesterday, 7.7k total. A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI."></a>
+<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/Koimsurai/Arke"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 Koimsurai/Arke: +1.7k stars since yesterday, 9.4k total. A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI."></a><a href="https://github.com/wrong-nebula/sculta"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 wrong-nebula/sculta: +1.4k stars since yesterday, 18.1k total. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"></a><a href="https://github.com/bilalgursen/liquid-glass"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 bilalgursen/liquid-glass: +1.2k stars since yesterday, 5.9k total. Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics."></a>
 <!--TRENDING_END-->
 
 <br>
 
 <!--REPO_OF_DAY_START-->
-<a href="https://github.com/mxhm11cr/WSM"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: mxhm11cr/WSM — Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."></a>
+<a href="https://github.com/microsoft/FreeHand"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: microsoft/FreeHand — The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word p"></a>
 
 <details>
 <summary><b>Departure log</b> · 30 picks over the last 30 days</summary>
@@ -33,6 +33,7 @@
 
 | Date | Repository | Language | Stars | Gained |
 |:--|:--|:--|--:|--:|
+| Dec 11 | [**microsoft/FreeHand**](https://github.com/microsoft/FreeHand)<br><sub>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold fro…</sub> | Python | 10.2k | +651 |
 | Dec 10 | [**mxhm11cr/WSM**](https://github.com/mxhm11cr/WSM)<br><sub>Run macOS applications on your Windows desktop, with a background runtime and integrated app wi…</sub> | C++ | 6.8k | +652 |
 | Dec 9 | [**larpcity/larp**](https://github.com/larpcity/larp)<br><sub>larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (co…</sub> | HLSL | 12.9k | +2.6k |
 | Dec 8 | [**DeadInternetStudios/100x-engineer-skill**](https://github.com/DeadInternetStudios/100x-engineer-skill)<br><sub>100x is a skill by a former Cursor engineer that turns prompts into formally verified, producti…</sub> | JavaScript | 5.4k | +478 |
@@ -62,7 +63,6 @@
 | Nov 14 | [**openfilm/openfilm**](https://github.com/openfilm/openfilm)<br><sub>The open source AI video agent: turns any coding agent into a video agent, with an editor to ch…</sub> | TypeScript | 6.7k | +686 |
 | Nov 13 | [**kingcharleslzy-ai/dsh-purge**](https://github.com/kingcharleslzy-ai/dsh-purge)<br><sub>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh…</sub> | JavaScript | 7.6k | +447 |
 | Nov 12 | [**NotRexed/Hookshot**](https://github.com/NotRexed/Hookshot)<br><sub>A Native Recompilation Of The Legend Of Zelda: Ocarina Of Time Nintendo Switch 2 Remake</sub> | C++ | 8.0k | +1.3k |
-| Nov 11 | [**JuneYaooo/rea-video**](https://github.com/JuneYaooo/rea-video)<br><sub>Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it…</sub> | Python | 6.5k | +799 |
 
 </details>
 <!--REPO_OF_DAY_END-->
@@ -84,7 +84,6 @@ GitHub has no trending API, so this page measures velocity itself. Every night a
 
 <img src="assets/generated/board-footer.svg" width="100%" alt="yoshibase — rebuilt nightly by GitHub Actions">
 
-<!-- refreshed daily -->
 <!--SYNCED_AT_START-->
-<!-- synced: 2026-12-10 12:44 UTC -->
+<!-- synced: 2026-12-11 13:26 UTC -->
 <!--SYNCED_AT_END-->

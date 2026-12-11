@@ -1,13 +1,13 @@
 [
   {
     "flag": "flag-intl",
-    "cat": "zap",
-    "repo": "larpcity/larp",
-    "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-    "lang": "HLSL",
-    "stars": "15.1k",
-    "forks": "2.4k",
-    "stars_today": "+2.2k"
+    "cat": "crab",
+    "repo": "Koimsurai/Arke",
+    "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+    "lang": "Rust",
+    "stars": "9.4k",
+    "forks": "398",
+    "stars_today": "+1.7k"
   },
   {
     "flag": "flag-intl",
@@ -15,18 +15,18 @@
     "repo": "wrong-nebula/sculta",
     "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "lang": "Rust",
-    "stars": "16.7k",
-    "forks": "1.3k",
-    "stars_today": "+2.2k"
+    "stars": "18.1k",
+    "forks": "1.4k",
+    "stars_today": "+1.4k"
   },
   {
     "flag": "flag-intl",
-    "cat": "crab",
-    "repo": "Koimsurai/Arke",
-    "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-    "lang": "Rust",
-    "stars": "7.7k",
-    "forks": "337",
-    "stars_today": "+1.3k"
+    "cat": "atom",
+    "repo": "bilalgursen/liquid-glass",
+    "desc": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
+    "lang": "TypeScript",
+    "stars": "5.9k",
+    "forks": "302",
+    "stars_today": "+1.2k"
   }
 ]
