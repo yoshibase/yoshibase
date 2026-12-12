@@ -1,7 +1,6 @@
 <img src="assets/generated/board-header.svg" width="100%" alt="Hasan Ozdemir — Product Engineer. Focus: AI/ML, automation, knowledge management, data processing.">
 
 <br>
-<!-- profile:active -->
 
 <div align="center">
 
@@ -20,13 +19,13 @@
 <br>
 
 <!--TRENDING_START-->
-<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/Koimsurai/Arke"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 Koimsurai/Arke: +1.7k stars since yesterday, 9.4k total. A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI."></a><a href="https://github.com/wrong-nebula/sculta"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 wrong-nebula/sculta: +1.4k stars since yesterday, 18.1k total. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"></a><a href="https://github.com/bilalgursen/liquid-glass"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 bilalgursen/liquid-glass: +1.2k stars since yesterday, 5.9k total. Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics."></a>
+<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/tiann/iDroid"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 tiann/iDroid: +2.5k stars since yesterday, 9.3k total. Open an app. You&#x27;re in iOS."></a><a href="https://github.com/Koimsurai/Arke"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 Koimsurai/Arke: +1.4k stars since yesterday, 10.7k total. A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI."></a><a href="https://github.com/gelenmedya/rustyfiles"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 gelenmedya/rustyfiles: +862 stars since yesterday, 6.9k total. A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explo"></a>
 <!--TRENDING_END-->
 
 <br>
 
 <!--REPO_OF_DAY_START-->
-<a href="https://github.com/microsoft/FreeHand"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: microsoft/FreeHand — The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word p"></a>
+<a href="https://github.com/tiann/iDroid"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: tiann/iDroid — Open an app. You&#x27;re in iOS."></a>
 
 <details>
 <summary><b>Departure log</b> · 30 picks over the last 30 days</summary>
@@ -34,6 +33,7 @@
 
 | Date | Repository | Language | Stars | Gained |
 |:--|:--|:--|--:|--:|
+| Dec 12 | [**tiann/iDroid**](https://github.com/tiann/iDroid)<br><sub>Open an app. You're in iOS.</sub> | C++ | 9.3k | +2.5k |
 | Dec 11 | [**microsoft/FreeHand**](https://github.com/microsoft/FreeHand)<br><sub>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold fro…</sub> | Python | 10.2k | +651 |
 | Dec 10 | [**mxhm11cr/WSM**](https://github.com/mxhm11cr/WSM)<br><sub>Run macOS applications on your Windows desktop, with a background runtime and integrated app wi…</sub> | C++ | 6.8k | +652 |
 | Dec 9 | [**larpcity/larp**](https://github.com/larpcity/larp)<br><sub>larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (co…</sub> | HLSL | 12.9k | +2.6k |
@@ -63,7 +63,6 @@
 | Nov 15 | [**Lee-xeo/Claude-Cage**](https://github.com/Lee-xeo/Claude-Cage)<br><sub>Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。</sub> | Go | 5.5k | +245 |
 | Nov 14 | [**openfilm/openfilm**](https://github.com/openfilm/openfilm)<br><sub>The open source AI video agent: turns any coding agent into a video agent, with an editor to ch…</sub> | TypeScript | 6.7k | +686 |
 | Nov 13 | [**kingcharleslzy-ai/dsh-purge**](https://github.com/kingcharleslzy-ai/dsh-purge)<br><sub>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh…</sub> | JavaScript | 7.6k | +447 |
-| Nov 12 | [**NotRexed/Hookshot**](https://github.com/NotRexed/Hookshot)<br><sub>A Native Recompilation Of The Legend Of Zelda: Ocarina Of Time Nintendo Switch 2 Remake</sub> | C++ | 8.0k | +1.3k |
 
 </details>
 <!--REPO_OF_DAY_END-->
@@ -86,5 +85,5 @@ GitHub has no trending API, so this page measures velocity itself. Every night a
 <img src="assets/generated/board-footer.svg" width="100%" alt="yoshibase — rebuilt nightly by GitHub Actions">
 
 <!--SYNCED_AT_START-->
-<!-- synced: 2026-12-11 13:26 UTC -->
+<!-- synced: 2026-12-12 13:29 UTC -->
 <!--SYNCED_AT_END-->

@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 12",
+    "flag": "flag-intl",
+    "cat": "mobile",
+    "repo": "tiann/iDroid",
+    "desc": "Open an app. You're in iOS.",
+    "lang": "C++",
+    "stars": "9.3k",
+    "forks": "992",
+    "stars_today": "+2.5k"
+  },
+  {
     "date": "Dec 11",
     "flag": "flag-intl",
     "cat": "brain",
@@ -317,16 +328,5 @@
     "stars": "7.6k",
     "forks": "3.4k",
     "stars_today": "+447"
-  },
-  {
-    "date": "Nov 12",
-    "flag": "flag-intl",
-    "cat": "package",
-    "repo": "NotRexed/Hookshot",
-    "desc": "A Native Recompilation Of The Legend Of Zelda: Ocarina Of Time Nintendo Switch 2 Remake",
-    "lang": "C++",
-    "stars": "8.0k",
-    "forks": "722",
-    "stars_today": "+1.3k"
   }
 ]
