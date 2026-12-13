@@ -1,32 +1,32 @@
 [
   {
     "flag": "flag-intl",
+    "cat": "robot",
+    "repo": "wrong-nebula/sculta",
+    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "lang": "Rust",
+    "stars": "21.8k",
+    "forks": "1.7k",
+    "stars_today": "+2.9k"
+  },
+  {
+    "flag": "flag-intl",
+    "cat": "package",
+    "repo": "skuza-oss/vodka",
+    "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+    "lang": "HLSL",
+    "stars": "6.8k",
+    "forks": "693",
+    "stars_today": "+2.2k"
+  },
+  {
+    "flag": "flag-intl",
     "cat": "mobile",
     "repo": "tiann/iDroid",
     "desc": "Open an app. You're in iOS.",
     "lang": "C++",
-    "stars": "9.3k",
-    "forks": "992",
-    "stars_today": "+2.5k"
-  },
-  {
-    "flag": "flag-intl",
-    "cat": "crab",
-    "repo": "Koimsurai/Arke",
-    "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-    "lang": "Rust",
-    "stars": "10.7k",
-    "forks": "442",
-    "stars_today": "+1.4k"
-  },
-  {
-    "flag": "flag-intl",
-    "cat": "crab",
-    "repo": "gelenmedya/rustyfiles",
-    "desc": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-    "lang": "Rust",
-    "stars": "6.9k",
-    "forks": "429",
-    "stars_today": "+862"
+    "stars": "10.8k",
+    "forks": "1.2k",
+    "stars_today": "+1.5k"
   }
 ]

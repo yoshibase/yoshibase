@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 13",
+    "flag": "flag-intl",
+    "cat": "package",
+    "repo": "skuza-oss/vodka",
+    "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+    "lang": "HLSL",
+    "stars": "6.8k",
+    "forks": "693",
+    "stars_today": "+2.2k"
+  },
+  {
     "date": "Dec 12",
     "flag": "flag-intl",
     "cat": "mobile",
@@ -317,16 +328,5 @@
     "stars": "6.7k",
     "forks": "643",
     "stars_today": "+686"
-  },
-  {
-    "date": "Nov 13",
-    "flag": "flag-intl",
-    "cat": "robot",
-    "repo": "kingcharleslzy-ai/dsh-purge",
-    "desc": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-    "lang": "JavaScript",
-    "stars": "7.6k",
-    "forks": "3.4k",
-    "stars_today": "+447"
   }
 ]
