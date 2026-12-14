@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 14",
+    "flag": "flag-intl",
+    "cat": "robot",
+    "repo": "alesha-pro/llm.asm",
+    "desc": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "lang": "Assembly",
+    "stars": "7.9k",
+    "forks": "1.2k",
+    "stars_today": "+619"
+  },
+  {
     "date": "Dec 13",
     "flag": "flag-intl",
     "cat": "package",
@@ -317,16 +328,5 @@
     "stars": "5.5k",
     "forks": "620",
     "stars_today": "+245"
-  },
-  {
-    "date": "Nov 14",
-    "flag": "flag-intl",
-    "cat": "robot",
-    "repo": "openfilm/openfilm",
-    "desc": "The open source AI video agent: turns any coding agent into a video agent, with an editor to change anything it makes.",
-    "lang": "TypeScript",
-    "stars": "6.7k",
-    "forks": "643",
-    "stars_today": "+686"
   }
 ]
