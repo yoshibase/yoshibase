@@ -1,32 +1,32 @@
 [
   {
+    "flag": "flag-pl",
+    "cat": "zap",
+    "repo": "rokartur/rscode",
+    "desc": "Visual Studio Code, rebuilt in Rust",
+    "lang": "Rust",
+    "stars": "10.5k",
+    "forks": "592",
+    "stars_today": "+4.0k"
+  },
+  {
     "flag": "flag-intl",
     "cat": "robot",
     "repo": "wrong-nebula/sculta",
     "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "lang": "Rust",
-    "stars": "25.2k",
-    "forks": "2.0k",
-    "stars_today": "+3.4k"
+    "stars": "28.0k",
+    "forks": "2.2k",
+    "stars_today": "+2.8k"
   },
   {
     "flag": "flag-intl",
-    "cat": "package",
-    "repo": "skuza-oss/vodka",
-    "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-    "lang": "HLSL",
-    "stars": "9.0k",
-    "forks": "926",
-    "stars_today": "+2.2k"
-  },
-  {
-    "flag": "flag-intl",
-    "cat": "crab",
-    "repo": "gelenmedya/rustyfiles",
-    "desc": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-    "lang": "Rust",
-    "stars": "9.8k",
-    "forks": "575",
-    "stars_today": "+1.7k"
+    "cat": "chart",
+    "repo": "gary23w/f-ck_data_brokers",
+    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "lang": "Python",
+    "stars": "8.9k",
+    "forks": "693",
+    "stars_today": "+2.1k"
   }
 ]

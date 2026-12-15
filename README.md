@@ -4,9 +4,9 @@
 
 <div align="center">
 
-<a href="https://github.com/yoshibase?tab=repositories"><img src="assets/generated/button-repositories.svg" height="40" alt="Repositories"></a>
 <a href="https://www.linkedin.com/in/oz1127"><img src="assets/generated/button-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
 <a href="https://github.com/yoshibase"><img src="assets/generated/button-github.svg" height="40" alt="GitHub"></a>&nbsp;
+<a href="https://github.com/yoshibase?tab=repositories"><img src="assets/generated/button-repositories.svg" height="40" alt="Repositories"></a>
 
 <br>
 
@@ -19,13 +19,13 @@
 <br>
 
 <!--TRENDING_START-->
-<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/wrong-nebula/sculta"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 wrong-nebula/sculta: +3.4k stars since yesterday, 25.2k total. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"></a><a href="https://github.com/skuza-oss/vodka"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 skuza-oss/vodka: +2.2k stars since yesterday, 9.0k total. VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"></a><a href="https://github.com/gelenmedya/rustyfiles"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 gelenmedya/rustyfiles: +1.7k stars since yesterday, 9.8k total. A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explo"></a>
+<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/rokartur/rscode"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 rokartur/rscode: +4.0k stars since yesterday, 10.5k total. Visual Studio Code, rebuilt in Rust"></a><a href="https://github.com/wrong-nebula/sculta"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 wrong-nebula/sculta: +2.8k stars since yesterday, 28.0k total. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"></a><a href="https://github.com/gary23w/f-ck_data_brokers"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 gary23w/f-ck_data_brokers: +2.1k stars since yesterday, 8.9k total. f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."></a>
 <!--TRENDING_END-->
 
 <br>
 
 <!--REPO_OF_DAY_START-->
-<a href="https://github.com/alesha-pro/llm.asm"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: alesha-pro/llm.asm — Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s"></a>
+<a href="https://github.com/wrong-nebula/sculta"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: wrong-nebula/sculta — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"></a>
 
 <details>
 <summary><b>Departure log</b> · 30 picks over the last 30 days</summary>
@@ -33,6 +33,7 @@
 
 | Date | Repository | Language | Stars | Gained |
 |:--|:--|:--|--:|--:|
+| Dec 15 | [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta)<br><sub>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Ble…</sub> | Rust | 28.0k | +2.8k |
 | Dec 14 | [**alesha-pro/llm.asm**](https://github.com/alesha-pro/llm.asm)<br><sub>Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3…</sub> | Assembly | 7.9k | +619 |
 | Dec 13 | [**skuza-oss/vodka**](https://github.com/skuza-oss/vodka)<br><sub>VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by…</sub> | HLSL | 6.8k | +2.2k |
 | Dec 12 | [**tiann/iDroid**](https://github.com/tiann/iDroid)<br><sub>Open an app. You're in iOS.</sub> | C++ | 9.3k | +2.5k |
@@ -62,7 +63,6 @@
 | Nov 18 | [**Minireel/HGhub**](https://github.com/Minireel/HGhub)<br><sub>Plug-in media player</sub> | Rust | 9.9k | +302 |
 | Nov 17 | [**libracoder/kiri**](https://github.com/libracoder/kiri)<br><sub>A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative</sub> | Rust | 9.2k | +2.4k |
 | Nov 16 | [**horizon-rust/horizon**](https://github.com/horizon-rust/horizon)<br><sub>Minecraft: Java Edition 26.3 rewritten from scratch in Rust, checked against vanilla with 281 d…</sub> | Rust | 10.3k | +489 |
-| Nov 15 | [**Lee-xeo/Claude-Cage**](https://github.com/Lee-xeo/Claude-Cage)<br><sub>Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。</sub> | Go | 5.5k | +245 |
 
 </details>
 <!--REPO_OF_DAY_END-->
@@ -84,7 +84,6 @@ GitHub has no trending API, so this page measures velocity itself. Every night a
 
 <img src="assets/generated/board-footer.svg" width="100%" alt="yoshibase — rebuilt nightly by GitHub Actions">
 
-<!-- refreshed daily -->
 <!--SYNCED_AT_START-->
-<!-- synced: 2026-12-14 12:11 UTC -->
+<!-- synced: 2026-12-15 18:04 UTC -->
 <!--SYNCED_AT_END-->

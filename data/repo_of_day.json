@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 15",
+    "flag": "flag-intl",
+    "cat": "robot",
+    "repo": "wrong-nebula/sculta",
+    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "lang": "Rust",
+    "stars": "28.0k",
+    "forks": "2.2k",
+    "stars_today": "+2.8k"
+  },
+  {
     "date": "Dec 14",
     "flag": "flag-intl",
     "cat": "robot",
@@ -317,16 +328,5 @@
     "stars": "10.3k",
     "forks": "1.7k",
     "stars_today": "+489"
-  },
-  {
-    "date": "Nov 15",
-    "flag": "flag-intl",
-    "cat": "package",
-    "repo": "Lee-xeo/Claude-Cage",
-    "desc": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
-    "lang": "Go",
-    "stars": "5.5k",
-    "forks": "620",
-    "stars_today": "+245"
   }
 ]
