@@ -19,13 +19,13 @@
 <br>
 
 <!--TRENDING_START-->
-<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/rokartur/rscode"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 rokartur/rscode: +4.0k stars since yesterday, 10.5k total. Visual Studio Code, rebuilt in Rust"></a><a href="https://github.com/wrong-nebula/sculta"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 wrong-nebula/sculta: +2.8k stars since yesterday, 28.0k total. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"></a><a href="https://github.com/gary23w/f-ck_data_brokers"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 gary23w/f-ck_data_brokers: +2.1k stars since yesterday, 8.9k total. f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."></a>
+<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/walidboulanouar/freefall"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 walidboulanouar/freefall: +8.0k stars since yesterday, 12.6k total. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."></a><a href="https://github.com/LewisOrton/tailremote"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 LewisOrton/tailremote: +1.4k stars since yesterday, 8.2k total. The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale &amp; LAN."></a><a href="https://github.com/wrong-nebula/sculta"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 wrong-nebula/sculta: +1.2k stars since yesterday, 29.2k total. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"></a>
 <!--TRENDING_END-->
 
 <br>
 
 <!--REPO_OF_DAY_START-->
-<a href="https://github.com/wrong-nebula/sculta"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: wrong-nebula/sculta — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"></a>
+<a href="https://github.com/walidboulanouar/freefall"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."></a>
 
 <details>
 <summary><b>Departure log</b> · 30 picks over the last 30 days</summary>
@@ -33,6 +33,7 @@
 
 | Date | Repository | Language | Stars | Gained |
 |:--|:--|:--|--:|--:|
+| Dec 16 | [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall)<br><sub>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for mac…</sub> | Python | 12.6k | +8.0k |
 | Dec 15 | [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta)<br><sub>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Ble…</sub> | Rust | 28.0k | +2.8k |
 | Dec 14 | [**alesha-pro/llm.asm**](https://github.com/alesha-pro/llm.asm)<br><sub>Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3…</sub> | Assembly | 7.9k | +619 |
 | Dec 13 | [**skuza-oss/vodka**](https://github.com/skuza-oss/vodka)<br><sub>VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by…</sub> | HLSL | 6.8k | +2.2k |
@@ -62,7 +63,6 @@
 | Nov 19 | [**RoutineMiku/apkstart**](https://github.com/RoutineMiku/apkstart)<br><sub>Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时</sub> | JavaScript | 8.0k | +431 |
 | Nov 18 | [**Minireel/HGhub**](https://github.com/Minireel/HGhub)<br><sub>Plug-in media player</sub> | Rust | 9.9k | +302 |
 | Nov 17 | [**libracoder/kiri**](https://github.com/libracoder/kiri)<br><sub>A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative</sub> | Rust | 9.2k | +2.4k |
-| Nov 16 | [**horizon-rust/horizon**](https://github.com/horizon-rust/horizon)<br><sub>Minecraft: Java Edition 26.3 rewritten from scratch in Rust, checked against vanilla with 281 d…</sub> | Rust | 10.3k | +489 |
 
 </details>
 <!--REPO_OF_DAY_END-->
@@ -85,5 +85,5 @@ GitHub has no trending API, so this page measures velocity itself. Every night a
 <img src="assets/generated/board-footer.svg" width="100%" alt="yoshibase — rebuilt nightly by GitHub Actions">
 
 <!--SYNCED_AT_START-->
-<!-- synced: 2026-12-15 18:04 UTC -->
+<!-- synced: 2026-12-16 10:53 UTC -->
 <!--SYNCED_AT_END-->

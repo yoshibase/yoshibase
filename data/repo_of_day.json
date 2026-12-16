@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 16",
+    "flag": "flag-fr",
+    "cat": "brain",
+    "repo": "walidboulanouar/freefall",
+    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "lang": "Python",
+    "stars": "12.6k",
+    "forks": "2.2k",
+    "stars_today": "+8.0k"
+  },
+  {
     "date": "Dec 15",
     "flag": "flag-intl",
     "cat": "robot",
@@ -317,16 +328,5 @@
     "stars": "9.2k",
     "forks": "412",
     "stars_today": "+2.4k"
-  },
-  {
-    "date": "Nov 16",
-    "flag": "flag-intl",
-    "cat": "crab",
-    "repo": "horizon-rust/horizon",
-    "desc": "Minecraft: Java Edition 26.3 rewritten from scratch in Rust, checked against vanilla with 281 differential harnesses. Get it with the Horizon launcher.",
-    "lang": "Rust",
-    "stars": "10.3k",
-    "forks": "1.7k",
-    "stars_today": "+489"
   }
 ]
