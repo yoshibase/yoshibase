@@ -19,13 +19,13 @@
 <br>
 
 <!--TRENDING_START-->
-<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/walidboulanouar/freefall"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 walidboulanouar/freefall: +8.0k stars since yesterday, 12.6k total. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."></a><a href="https://github.com/LewisOrton/tailremote"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 LewisOrton/tailremote: +1.4k stars since yesterday, 8.2k total. The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale &amp; LAN."></a><a href="https://github.com/wrong-nebula/sculta"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 wrong-nebula/sculta: +1.2k stars since yesterday, 29.2k total. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"></a>
+<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/walidboulanouar/freefall"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 walidboulanouar/freefall: +7.4k stars since yesterday, 20.0k total. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."></a><a href="https://github.com/wrong-nebula/sculta"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 wrong-nebula/sculta: +1.0k stars since yesterday, 30.2k total. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"></a><a href="https://github.com/gelenmedya/rustyfiles"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 gelenmedya/rustyfiles: +948 stars since yesterday, 13.4k total. A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explo"></a>
 <!--TRENDING_END-->
 
 <br>
 
 <!--REPO_OF_DAY_START-->
-<a href="https://github.com/walidboulanouar/freefall"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."></a>
+<a href="https://github.com/LewisOrton/tailremote"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: LewisOrton/tailremote — The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale &amp; LAN."></a>
 
 <details>
 <summary><b>Departure log</b> · 30 picks over the last 30 days</summary>
@@ -33,6 +33,7 @@
 
 | Date | Repository | Language | Stars | Gained |
 |:--|:--|:--|--:|--:|
+| Dec 17 | [**LewisOrton/tailremote**](https://github.com/LewisOrton/tailremote)<br><sub>The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency…</sub> | C | 9.1k | +933 |
 | Dec 16 | [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall)<br><sub>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for mac…</sub> | Python | 12.6k | +8.0k |
 | Dec 15 | [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta)<br><sub>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Ble…</sub> | Rust | 28.0k | +2.8k |
 | Dec 14 | [**alesha-pro/llm.asm**](https://github.com/alesha-pro/llm.asm)<br><sub>Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3…</sub> | Assembly | 7.9k | +619 |
@@ -62,7 +63,6 @@
 | Nov 20 | [**vercel-labs/ui**](https://github.com/vercel-labs/ui)<br><sub>A library of behaviors for agents to build the next generation of user interfaces.</sub> | TypeScript | 6.2k | +235 |
 | Nov 19 | [**RoutineMiku/apkstart**](https://github.com/RoutineMiku/apkstart)<br><sub>Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时</sub> | JavaScript | 8.0k | +431 |
 | Nov 18 | [**Minireel/HGhub**](https://github.com/Minireel/HGhub)<br><sub>Plug-in media player</sub> | Rust | 9.9k | +302 |
-| Nov 17 | [**libracoder/kiri**](https://github.com/libracoder/kiri)<br><sub>A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative</sub> | Rust | 9.2k | +2.4k |
 
 </details>
 <!--REPO_OF_DAY_END-->
@@ -85,5 +85,5 @@ GitHub has no trending API, so this page measures velocity itself. Every night a
 <img src="assets/generated/board-footer.svg" width="100%" alt="yoshibase — rebuilt nightly by GitHub Actions">
 
 <!--SYNCED_AT_START-->
-<!-- synced: 2026-12-16 10:53 UTC -->
+<!-- synced: 2026-12-17 04:28 UTC -->
 <!--SYNCED_AT_END-->
