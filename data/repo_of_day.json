@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 18",
+    "flag": "flag-intl",
+    "cat": "crab",
+    "repo": "gelenmedya/rustyfiles",
+    "desc": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+    "lang": "Rust",
+    "stars": "14.2k",
+    "forks": "838",
+    "stars_today": "+855"
+  },
+  {
     "date": "Dec 17",
     "flag": "flag-intl",
     "cat": "package",
@@ -317,16 +328,5 @@
     "stars": "8.0k",
     "forks": "766",
     "stars_today": "+431"
-  },
-  {
-    "date": "Nov 18",
-    "flag": "flag-intl",
-    "cat": "package",
-    "repo": "Minireel/HGhub",
-    "desc": "Plug-in media player",
-    "lang": "Rust",
-    "stars": "9.9k",
-    "forks": "8.4k",
-    "stars_today": "+302"
   }
 ]
