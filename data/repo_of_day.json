@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 19",
+    "flag": "flag-intl",
+    "cat": "robot",
+    "repo": "PopostAI/popost",
+    "desc": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+    "lang": "HTML",
+    "stars": "4.9k",
+    "forks": "415",
+    "stars_today": "+1.2k"
+  },
+  {
     "date": "Dec 18",
     "flag": "flag-intl",
     "cat": "crab",
@@ -317,16 +328,5 @@
     "stars": "6.2k",
     "forks": "214",
     "stars_today": "+235"
-  },
-  {
-    "date": "Nov 19",
-    "flag": "flag-intl",
-    "cat": "package",
-    "repo": "RoutineMiku/apkstart",
-    "desc": "Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时",
-    "lang": "JavaScript",
-    "stars": "8.0k",
-    "forks": "766",
-    "stars_today": "+431"
   }
 ]

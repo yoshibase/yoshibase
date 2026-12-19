@@ -5,28 +5,28 @@
     "repo": "walidboulanouar/freefall",
     "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "lang": "Python",
-    "stars": "26.6k",
-    "forks": "4.7k",
-    "stars_today": "+6.6k"
+    "stars": "31.0k",
+    "forks": "5.4k",
+    "stars_today": "+4.4k"
   },
   {
     "flag": "flag-intl",
     "cat": "robot",
-    "repo": "wrong-nebula/sculta",
-    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-    "lang": "Rust",
-    "stars": "31.5k",
-    "forks": "2.4k",
+    "repo": "PopostAI/popost",
+    "desc": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+    "lang": "HTML",
+    "stars": "4.9k",
+    "forks": "415",
     "stars_today": "+1.2k"
   },
   {
     "flag": "flag-intl",
-    "cat": "package",
-    "repo": "LewisOrton/tailremote",
-    "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-    "lang": "C",
-    "stars": "10.4k",
-    "forks": "869",
-    "stars_today": "+1.2k"
+    "cat": "crab",
+    "repo": "Koimsurai/Arke",
+    "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+    "lang": "Rust",
+    "stars": "18.4k",
+    "forks": "779",
+    "stars_today": "+1.1k"
   }
 ]
