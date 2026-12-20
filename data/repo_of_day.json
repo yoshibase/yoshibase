@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 20",
+    "flag": "flag-intl",
+    "cat": "crab",
+    "repo": "Lemxy/WinRust",
+    "desc": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+    "lang": "Rust",
+    "stars": "6.8k",
+    "forks": "490",
+    "stars_today": "+445"
+  },
+  {
     "date": "Dec 19",
     "flag": "flag-intl",
     "cat": "robot",
@@ -317,16 +328,5 @@
     "stars": "13.9k",
     "forks": "5.4k",
     "stars_today": "+1.6k"
-  },
-  {
-    "date": "Nov 20",
-    "flag": "flag-intl",
-    "cat": "palette",
-    "repo": "vercel-labs/ui",
-    "desc": "A library of behaviors for agents to build the next generation of user interfaces.",
-    "lang": "TypeScript",
-    "stars": "6.2k",
-    "forks": "214",
-    "stars_today": "+235"
   }
 ]

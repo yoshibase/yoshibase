@@ -1,23 +1,23 @@
 [
   {
+    "flag": "flag-us",
+    "cat": "package",
+    "repo": "anthropics/rattle",
+    "desc": "",
+    "lang": "Rust",
+    "stars": "21.5k",
+    "forks": "1.5k",
+    "stars_today": "+11.0k"
+  },
+  {
     "flag": "flag-fr",
     "cat": "brain",
     "repo": "walidboulanouar/freefall",
     "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "lang": "Python",
-    "stars": "31.0k",
-    "forks": "5.4k",
-    "stars_today": "+4.4k"
-  },
-  {
-    "flag": "flag-intl",
-    "cat": "robot",
-    "repo": "PopostAI/popost",
-    "desc": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
-    "lang": "HTML",
-    "stars": "4.9k",
-    "forks": "415",
-    "stars_today": "+1.2k"
+    "stars": "34.1k",
+    "forks": "5.8k",
+    "stars_today": "+3.0k"
   },
   {
     "flag": "flag-intl",
@@ -25,8 +25,8 @@
     "repo": "Koimsurai/Arke",
     "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
     "lang": "Rust",
-    "stars": "18.4k",
-    "forks": "779",
-    "stars_today": "+1.1k"
+    "stars": "19.9k",
+    "forks": "820",
+    "stars_today": "+1.5k"
   }
 ]
