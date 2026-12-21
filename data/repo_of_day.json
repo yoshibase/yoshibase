@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 21",
+    "flag": "flag-us",
+    "cat": "package",
+    "repo": "anthropics/rattle",
+    "desc": "",
+    "lang": "Rust",
+    "stars": "26.4k",
+    "forks": "2.0k",
+    "stars_today": "+4.9k"
+  },
+  {
     "date": "Dec 20",
     "flag": "flag-intl",
     "cat": "crab",
@@ -317,16 +328,5 @@
     "stars": "5.9k",
     "forks": "493",
     "stars_today": "+465"
-  },
-  {
-    "date": "Nov 21",
-    "flag": "flag-intl",
-    "cat": "robot",
-    "repo": "BaaRai/ARTEX",
-    "desc": "ARTEX - AI autonomous penetration testing system (English translation; upstream: Autumn-27/ARTEX, AGPL-3.0)",
-    "lang": "Go",
-    "stars": "13.9k",
-    "forks": "5.4k",
-    "stars_today": "+1.6k"
   }
 ]

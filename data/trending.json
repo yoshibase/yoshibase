@@ -5,9 +5,9 @@
     "repo": "anthropics/rattle",
     "desc": "",
     "lang": "Rust",
-    "stars": "21.5k",
-    "forks": "1.5k",
-    "stars_today": "+11.0k"
+    "stars": "26.4k",
+    "forks": "2.0k",
+    "stars_today": "+4.9k"
   },
   {
     "flag": "flag-fr",
@@ -15,18 +15,18 @@
     "repo": "walidboulanouar/freefall",
     "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "lang": "Python",
-    "stars": "34.1k",
-    "forks": "5.8k",
-    "stars_today": "+3.0k"
+    "stars": "36.5k",
+    "forks": "6.2k",
+    "stars_today": "+2.5k"
   },
   {
     "flag": "flag-intl",
-    "cat": "crab",
-    "repo": "Koimsurai/Arke",
-    "desc": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-    "lang": "Rust",
-    "stars": "19.9k",
-    "forks": "820",
-    "stars_today": "+1.5k"
+    "cat": "package",
+    "repo": "jonathanmuller/NoModem",
+    "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "lang": "C",
+    "stars": "7.8k",
+    "forks": "953",
+    "stars_today": "+2.1k"
   }
 ]

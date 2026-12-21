@@ -1,7 +1,6 @@
 <img src="assets/generated/board-header.svg" width="100%" alt="Hasan Ozdemir — Product Engineer. Focus: AI/ML, automation, knowledge management, data processing.">
 
 <br>
-<!-- profile:active -->
 
 <div align="center">
 
@@ -20,13 +19,13 @@
 <br>
 
 <!--TRENDING_START-->
-<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/anthropics/rattle"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 anthropics/rattle: +11.0k stars since yesterday, 21.5k total."></a><a href="https://github.com/walidboulanouar/freefall"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 walidboulanouar/freefall: +3.0k stars since yesterday, 34.1k total. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."></a><a href="https://github.com/Koimsurai/Arke"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 Koimsurai/Arke: +1.5k stars since yesterday, 19.9k total. A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI."></a>
+<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/anthropics/rattle"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 anthropics/rattle: +4.9k stars since yesterday, 26.4k total."></a><a href="https://github.com/walidboulanouar/freefall"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 walidboulanouar/freefall: +2.5k stars since yesterday, 36.5k total. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."></a><a href="https://github.com/jonathanmuller/NoModem"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 jonathanmuller/NoModem: +2.1k stars since yesterday, 7.8k total. LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP"></a>
 <!--TRENDING_END-->
 
 <br>
 
 <!--REPO_OF_DAY_START-->
-<a href="https://github.com/Lemxy/WinRust"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: Lemxy/WinRust — Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe."></a>
+<a href="https://github.com/anthropics/rattle"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: anthropics/rattle"></a>
 
 <details>
 <summary><b>Departure log</b> · 30 picks over the last 30 days</summary>
@@ -34,6 +33,7 @@
 
 | Date | Repository | Language | Stars | Gained |
 |:--|:--|:--|--:|--:|
+| Dec 21 | [**anthropics/rattle**](https://github.com/anthropics/rattle) | Rust | 26.4k | +4.9k |
 | Dec 20 | [**Lemxy/WinRust**](https://github.com/Lemxy/WinRust)<br><sub>Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk clean…</sub> | Rust | 6.8k | +445 |
 | Dec 19 | [**PopostAI/popost**](https://github.com/PopostAI/popost)<br><sub>Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including Ti…</sub> | HTML | 4.9k | +1.2k |
 | Dec 18 | [**gelenmedya/rustyfiles**](https://github.com/gelenmedya/rustyfiles)<br><sub>A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as fol…</sub> | Rust | 14.2k | +855 |
@@ -63,7 +63,6 @@
 | Nov 24 | [**mdiri-ai/SoduWork**](https://github.com/mdiri-ai/SoduWork)<br><sub>The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.</sub> | JavaScript | 7.3k | +489 |
 | Nov 23 | [**ItsNotRexed/Leonida**](https://github.com/ItsNotRexed/Leonida)<br><sub>Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6</sub> | Python | 16.5k | +9.5k |
 | Nov 22 | [**krisgfx9/Wireless-Device-Battery-Monitor**](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor)<br><sub>Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/…</sub> | C++ | 5.9k | +465 |
-| Nov 21 | [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX)<br><sub>ARTEX - AI autonomous penetration testing system (English translation; upstream: Autumn-27/ARTE…</sub> | Go | 13.9k | +1.6k |
 
 </details>
 <!--REPO_OF_DAY_END-->
@@ -85,7 +84,6 @@ GitHub has no trending API, so this page measures velocity itself. Every night a
 
 <img src="assets/generated/board-footer.svg" width="100%" alt="yoshibase — rebuilt nightly by GitHub Actions">
 
-<!-- refreshed daily -->
 <!--SYNCED_AT_START-->
-<!-- synced: 2026-12-20 03:27 UTC -->
+<!-- synced: 2026-12-21 03:46 UTC -->
 <!--SYNCED_AT_END-->
