@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 22",
+    "flag": "flag-intl",
+    "cat": "package",
+    "repo": "the-shop/mitnc",
+    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "lang": null,
+    "stars": "20.2k",
+    "forks": "532",
+    "stars_today": "+6.2k"
+  },
+  {
     "date": "Dec 21",
     "flag": "flag-us",
     "cat": "package",
@@ -317,16 +328,5 @@
     "stars": "16.5k",
     "forks": "1.4k",
     "stars_today": "+9.5k"
-  },
-  {
-    "date": "Nov 22",
-    "flag": "flag-intl",
-    "cat": "mobile",
-    "repo": "krisgfx9/Wireless-Device-Battery-Monitor",
-    "desc": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
-    "lang": "C++",
-    "stars": "5.9k",
-    "forks": "493",
-    "stars_today": "+465"
   }
 ]
