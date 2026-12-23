@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 23",
+    "flag": "flag-intl",
+    "cat": "robot",
+    "repo": "sai2fast/zword",
+    "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "lang": "Rust",
+    "stars": "5.5k",
+    "forks": "687",
+    "stars_today": "+607"
+  },
+  {
     "date": "Dec 22",
     "flag": "flag-intl",
     "cat": "package",
@@ -317,16 +328,5 @@
     "stars": "7.3k",
     "forks": "628",
     "stars_today": "+489"
-  },
-  {
-    "date": "Nov 23",
-    "flag": "flag-intl",
-    "cat": "package",
-    "repo": "ItsNotRexed/Leonida",
-    "desc": "Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6",
-    "lang": "Python",
-    "stars": "16.5k",
-    "forks": "1.4k",
-    "stars_today": "+9.5k"
   }
 ]

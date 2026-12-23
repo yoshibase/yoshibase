@@ -5,19 +5,9 @@
     "repo": "the-shop/mitnc",
     "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
     "lang": null,
-    "stars": "20.2k",
-    "forks": "532",
-    "stars_today": "+6.2k"
-  },
-  {
-    "flag": "flag-us",
-    "cat": "package",
-    "repo": "anthropics/rattle",
-    "desc": "",
-    "lang": "Rust",
-    "stars": "30.2k",
-    "forks": "2.5k",
-    "stars_today": "+3.8k"
+    "stars": "22.3k",
+    "forks": "618",
+    "stars_today": "+2.2k"
   },
   {
     "flag": "flag-fr",
@@ -25,8 +15,18 @@
     "repo": "walidboulanouar/freefall",
     "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "lang": "Python",
-    "stars": "38.9k",
-    "forks": "6.5k",
-    "stars_today": "+2.3k"
+    "stars": "40.5k",
+    "forks": "6.8k",
+    "stars_today": "+1.6k"
+  },
+  {
+    "flag": "flag-us",
+    "cat": "package",
+    "repo": "anthropics/rattle",
+    "desc": "",
+    "lang": "Rust",
+    "stars": "31.7k",
+    "forks": "2.6k",
+    "stars_today": "+1.5k"
   }
 ]
