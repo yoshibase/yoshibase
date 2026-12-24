@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 24",
+    "flag": "flag-intl",
+    "cat": "robot",
+    "repo": "doorlessai/explainer-video",
+    "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+    "lang": "HTML",
+    "stars": "5.9k",
+    "forks": "931",
+    "stars_today": "+412"
+  },
+  {
     "date": "Dec 23",
     "flag": "flag-intl",
     "cat": "robot",
@@ -317,16 +328,5 @@
     "stars": "8.9k",
     "forks": "2.3k",
     "stars_today": "+918"
-  },
-  {
-    "date": "Nov 24",
-    "flag": "flag-intl",
-    "cat": "robot",
-    "repo": "mdiri-ai/SoduWork",
-    "desc": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
-    "lang": "JavaScript",
-    "stars": "7.3k",
-    "forks": "628",
-    "stars_today": "+489"
   }
 ]
