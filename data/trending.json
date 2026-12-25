@@ -5,9 +5,9 @@
     "repo": "anomalyco/blood",
     "desc": "A stupidly fast language for building anything.",
     "lang": "C",
-    "stars": "7.8k",
-    "forks": "242",
-    "stars_today": "+3.4k"
+    "stars": "10.0k",
+    "forks": "343",
+    "stars_today": "+2.2k"
   },
   {
     "flag": "flag-intl",
@@ -15,18 +15,18 @@
     "repo": "HuhDept/WinRust",
     "desc": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
     "lang": "Rust",
-    "stars": "11.8k",
-    "forks": "696",
-    "stars_today": "+2.6k"
+    "stars": "13.4k",
+    "forks": "790",
+    "stars_today": "+1.7k"
   },
   {
     "flag": "flag-intl",
-    "cat": "package",
-    "repo": "LewisOrton/tailremote",
-    "desc": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-    "lang": "C",
-    "stars": "15.4k",
-    "forks": "1.3k",
-    "stars_today": "+1.7k"
+    "cat": "dna",
+    "repo": "ACE-Music/ACE-Music-V1-Flash",
+    "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "lang": "Python",
+    "stars": "8.0k",
+    "forks": "396",
+    "stars_today": "+1.3k"
   }
 ]

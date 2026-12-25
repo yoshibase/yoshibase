@@ -1,7 +1,6 @@
 <img src="assets/generated/board-header.svg" width="100%" alt="Hasan Ozdemir — Product Engineer. Focus: AI/ML, automation, knowledge management, data processing.">
 
 <br>
-<!-- profile:active -->
 
 <div align="center">
 
@@ -20,13 +19,13 @@
 <br>
 
 <!--TRENDING_START-->
-<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/anomalyco/blood"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 anomalyco/blood: +3.4k stars since yesterday, 7.8k total. A stupidly fast language for building anything."></a><a href="https://github.com/HuhDept/WinRust"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 HuhDept/WinRust: +2.6k stars since yesterday, 11.8k total. Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe."></a><a href="https://github.com/LewisOrton/tailremote"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 LewisOrton/tailremote: +1.7k stars since yesterday, 15.4k total. The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale &amp; LAN."></a>
+<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/anomalyco/blood"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 anomalyco/blood: +2.2k stars since yesterday, 10.0k total. A stupidly fast language for building anything."></a><a href="https://github.com/HuhDept/WinRust"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 HuhDept/WinRust: +1.7k stars since yesterday, 13.4k total. Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe."></a><a href="https://github.com/ACE-Music/ACE-Music-V1-Flash"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 ACE-Music/ACE-Music-V1-Flash: +1.3k stars since yesterday, 8.0k total. ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio"></a>
 <!--TRENDING_END-->
 
 <br>
 
 <!--REPO_OF_DAY_START-->
-<a href="https://github.com/doorlessai/explainer-video"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: doorlessai/explainer-video — Recreate the visual styles of 100+ viral YouTube 3D &amp; animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown &amp; more) in pure Three.js &amp; Canvas code — $0 AI vide"></a>
+<a href="https://github.com/zheznanohana/nekodrop"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: zheznanohana/nekodrop — One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 Ai"></a>
 
 <details>
 <summary><b>Departure log</b> · 30 picks over the last 30 days</summary>
@@ -34,6 +33,7 @@
 
 | Date | Repository | Language | Stars | Gained |
 |:--|:--|:--|--:|--:|
+| Dec 25 | [**zheznanohana/nekodrop**](https://github.com/zheznanohana/nekodrop)<br><sub>One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already in…</sub> | Rust | 5.2k | +349 |
 | Dec 24 | [**doorlessai/explainer-video**](https://github.com/doorlessai/explainer-video)<br><sub>Recreate the visual styles of 100+ viral YouTube 3D &amp; animation channels (Vox, Kurzgesagt, Fern…</sub> | HTML | 5.9k | +412 |
 | Dec 23 | [**sai2fast/zword**](https://github.com/sai2fast/zword)<br><sub>The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every…</sub> | Rust | 5.5k | +607 |
 | Dec 22 | [**the-shop/mitnc**](https://github.com/the-shop/mitnc)<br><sub>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic…</sub> | — | 20.2k | +6.2k |
@@ -63,7 +63,6 @@
 | Nov 28 | [**XinaTian/MROffice**](https://github.com/XinaTian/MROffice)<br><sub>MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documen…</sub> | TypeScript | 5.2k | +445 |
 | Nov 27 | [**anefzaoui/misterdownloadmanager**](https://github.com/anefzaoui/misterdownloadmanager)<br><sub>misterdownloadmanager: The ultimate open-source, clean-room download manager written from scrat…</sub> | Rust | 18.6k | +373 |
 | Nov 26 | [**Marvisak/VIctory**](https://github.com/Marvisak/VIctory)<br><sub>An attempt at running GTA VI on PC</sub> | Rust | 12.8k | +1.1k |
-| Nov 25 | [**anhao/ai-pose-gallery-zh**](https://github.com/anhao/ai-pose-gallery-zh)<br><sub>中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊</sub> | TypeScript | 8.9k | +918 |
 
 </details>
 <!--REPO_OF_DAY_END-->
@@ -86,5 +85,5 @@ GitHub has no trending API, so this page measures velocity itself. Every night a
 <img src="assets/generated/board-footer.svg" width="100%" alt="yoshibase — rebuilt nightly by GitHub Actions">
 
 <!--SYNCED_AT_START-->
-<!-- synced: 2026-12-24 04:43 UTC -->
+<!-- synced: 2026-12-25 04:26 UTC -->
 <!--SYNCED_AT_END-->

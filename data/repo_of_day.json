@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 25",
+    "flag": "flag-cn",
+    "cat": "package",
+    "repo": "zheznanohana/nekodrop",
+    "desc": "One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。",
+    "lang": "Rust",
+    "stars": "5.2k",
+    "forks": "354",
+    "stars_today": "+349"
+  },
+  {
     "date": "Dec 24",
     "flag": "flag-intl",
     "cat": "robot",
@@ -317,16 +328,5 @@
     "stars": "12.8k",
     "forks": "2.1k",
     "stars_today": "+1.1k"
-  },
-  {
-    "date": "Nov 25",
-    "flag": "flag-intl",
-    "cat": "robot",
-    "repo": "anhao/ai-pose-gallery-zh",
-    "desc": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊",
-    "lang": "TypeScript",
-    "stars": "8.9k",
-    "forks": "2.3k",
-    "stars_today": "+918"
   }
 ]
