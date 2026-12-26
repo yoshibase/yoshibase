@@ -4,8 +4,8 @@
 
 <div align="center">
 
-<a href="https://github.com/yoshibase"><img src="assets/generated/button-github.svg" height="40" alt="GitHub"></a>&nbsp;
 <a href="https://www.linkedin.com/in/oz1127"><img src="assets/generated/button-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
+<a href="https://github.com/yoshibase"><img src="assets/generated/button-github.svg" height="40" alt="GitHub"></a>&nbsp;
 <a href="https://github.com/yoshibase?tab=repositories"><img src="assets/generated/button-repositories.svg" height="40" alt="Repositories"></a>
 
 <br>
@@ -19,13 +19,13 @@
 <br>
 
 <!--TRENDING_START-->
-<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/anomalyco/blood"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 anomalyco/blood: +2.2k stars since yesterday, 10.0k total. A stupidly fast language for building anything."></a><a href="https://github.com/HuhDept/WinRust"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 HuhDept/WinRust: +1.7k stars since yesterday, 13.4k total. Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe."></a><a href="https://github.com/ACE-Music/ACE-Music-V1-Flash"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 ACE-Music/ACE-Music-V1-Flash: +1.3k stars since yesterday, 8.0k total. ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio"></a>
+<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/anomalyco/blood"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 anomalyco/blood: +2.0k stars since yesterday, 12.0k total. A stupidly fast language for building anything."></a><a href="https://github.com/HuhDept/WinRust"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 HuhDept/WinRust: +1.6k stars since yesterday, 15.0k total. Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe."></a><a href="https://github.com/future-agi/omega"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 future-agi/omega: +1.1k stars since yesterday, 5.8k total. Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"></a>
 <!--TRENDING_END-->
 
 <br>
 
 <!--REPO_OF_DAY_START-->
-<a href="https://github.com/zheznanohana/nekodrop"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: zheznanohana/nekodrop — One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 Ai"></a>
+<a href="https://github.com/codeWithNitish01/OpenUltron"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: codeWithNitish01/OpenUltron — Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or"></a>
 
 <details>
 <summary><b>Departure log</b> · 30 picks over the last 30 days</summary>
@@ -33,6 +33,7 @@
 
 | Date | Repository | Language | Stars | Gained |
 |:--|:--|:--|--:|--:|
+| Dec 26 | [**codeWithNitish01/OpenUltron**](https://github.com/codeWithNitish01/OpenUltron)<br><sub>Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your…</sub> | Python | 4.5k | +546 |
 | Dec 25 | [**zheznanohana/nekodrop**](https://github.com/zheznanohana/nekodrop)<br><sub>One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already in…</sub> | Rust | 5.2k | +349 |
 | Dec 24 | [**doorlessai/explainer-video**](https://github.com/doorlessai/explainer-video)<br><sub>Recreate the visual styles of 100+ viral YouTube 3D &amp; animation channels (Vox, Kurzgesagt, Fern…</sub> | HTML | 5.9k | +412 |
 | Dec 23 | [**sai2fast/zword**](https://github.com/sai2fast/zword)<br><sub>The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every…</sub> | Rust | 5.5k | +607 |
@@ -62,7 +63,6 @@
 | Nov 29 | [**havenicec/google-qr-sms-helper**](https://github.com/havenicec/google-qr-sms-helper)<br><sub>Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-dig…</sub> | JavaScript | 7.6k | +353 |
 | Nov 28 | [**XinaTian/MROffice**](https://github.com/XinaTian/MROffice)<br><sub>MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documen…</sub> | TypeScript | 5.2k | +445 |
 | Nov 27 | [**anefzaoui/misterdownloadmanager**](https://github.com/anefzaoui/misterdownloadmanager)<br><sub>misterdownloadmanager: The ultimate open-source, clean-room download manager written from scrat…</sub> | Rust | 18.6k | +373 |
-| Nov 26 | [**Marvisak/VIctory**](https://github.com/Marvisak/VIctory)<br><sub>An attempt at running GTA VI on PC</sub> | Rust | 12.8k | +1.1k |
 
 </details>
 <!--REPO_OF_DAY_END-->
@@ -84,7 +84,6 @@ GitHub has no trending API, so this page measures velocity itself. Every night a
 
 <img src="assets/generated/board-footer.svg" width="100%" alt="yoshibase — rebuilt nightly by GitHub Actions">
 
-<!-- refreshed daily -->
 <!--SYNCED_AT_START-->
-<!-- synced: 2026-12-25 04:26 UTC -->
+<!-- synced: 2026-12-26 04:23 UTC -->
 <!--SYNCED_AT_END-->

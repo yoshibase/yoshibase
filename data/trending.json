@@ -5,9 +5,9 @@
     "repo": "anomalyco/blood",
     "desc": "A stupidly fast language for building anything.",
     "lang": "C",
-    "stars": "10.0k",
-    "forks": "343",
-    "stars_today": "+2.2k"
+    "stars": "12.0k",
+    "forks": "440",
+    "stars_today": "+2.0k"
   },
   {
     "flag": "flag-intl",
@@ -15,18 +15,18 @@
     "repo": "HuhDept/WinRust",
     "desc": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
     "lang": "Rust",
-    "stars": "13.4k",
-    "forks": "790",
-    "stars_today": "+1.7k"
+    "stars": "15.0k",
+    "forks": "886",
+    "stars_today": "+1.6k"
   },
   {
-    "flag": "flag-intl",
-    "cat": "dna",
-    "repo": "ACE-Music/ACE-Music-V1-Flash",
-    "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-    "lang": "Python",
-    "stars": "8.0k",
-    "forks": "396",
-    "stars_today": "+1.3k"
+    "flag": "flag-us",
+    "cat": "robot",
+    "repo": "future-agi/omega",
+    "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "lang": "TypeScript",
+    "stars": "5.8k",
+    "forks": "132",
+    "stars_today": "+1.1k"
   }
 ]

@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 26",
+    "flag": "flag-intl",
+    "cat": "robot",
+    "repo": "codeWithNitish01/OpenUltron",
+    "desc": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+    "lang": "Python",
+    "stars": "4.5k",
+    "forks": "709",
+    "stars_today": "+546"
+  },
+  {
     "date": "Dec 25",
     "flag": "flag-cn",
     "cat": "package",
@@ -317,16 +328,5 @@
     "stars": "18.6k",
     "forks": "1.6k",
     "stars_today": "+373"
-  },
-  {
-    "date": "Nov 26",
-    "flag": "flag-intl",
-    "cat": "package",
-    "repo": "Marvisak/VIctory",
-    "desc": "An attempt at running GTA VI on PC",
-    "lang": "Rust",
-    "stars": "12.8k",
-    "forks": "2.1k",
-    "stars_today": "+1.1k"
   }
 ]
