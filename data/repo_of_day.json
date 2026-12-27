@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 27",
+    "flag": "flag-intl",
+    "cat": "crab",
+    "repo": "HuhDept/WinRust",
+    "desc": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+    "lang": "Rust",
+    "stars": "16.5k",
+    "forks": "982",
+    "stars_today": "+1.4k"
+  },
+  {
     "date": "Dec 26",
     "flag": "flag-intl",
     "cat": "robot",
@@ -317,16 +328,5 @@
     "stars": "5.2k",
     "forks": "425",
     "stars_today": "+445"
-  },
-  {
-    "date": "Nov 27",
-    "flag": "flag-intl",
-    "cat": "crab",
-    "repo": "anefzaoui/misterdownloadmanager",
-    "desc": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
-    "lang": "Rust",
-    "stars": "18.6k",
-    "forks": "1.6k",
-    "stars_today": "+373"
   }
 ]

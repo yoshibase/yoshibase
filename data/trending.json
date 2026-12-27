@@ -5,8 +5,8 @@
     "repo": "anomalyco/blood",
     "desc": "A stupidly fast language for building anything.",
     "lang": "C",
-    "stars": "12.0k",
-    "forks": "440",
+    "stars": "14.0k",
+    "forks": "552",
     "stars_today": "+2.0k"
   },
   {
@@ -15,18 +15,18 @@
     "repo": "HuhDept/WinRust",
     "desc": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
     "lang": "Rust",
-    "stars": "15.0k",
-    "forks": "886",
-    "stars_today": "+1.6k"
+    "stars": "16.5k",
+    "forks": "982",
+    "stars_today": "+1.4k"
   },
   {
-    "flag": "flag-us",
+    "flag": "flag-intl",
     "cat": "robot",
-    "repo": "future-agi/omega",
-    "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-    "lang": "TypeScript",
-    "stars": "5.8k",
-    "forks": "132",
-    "stars_today": "+1.1k"
+    "repo": "wrong-nebula/sculta",
+    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "lang": "Rust",
+    "stars": "39.7k",
+    "forks": "3.1k",
+    "stars_today": "+1.0k"
   }
 ]
