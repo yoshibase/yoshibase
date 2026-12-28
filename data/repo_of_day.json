@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 28",
+    "flag": "flag-cn",
+    "cat": "robot",
+    "repo": "yetone/alma",
+    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "lang": "Go",
+    "stars": "7.1k",
+    "forks": "1.1k",
+    "stars_today": "+904"
+  },
+  {
     "date": "Dec 27",
     "flag": "flag-intl",
     "cat": "crab",
@@ -317,16 +328,5 @@
     "stars": "7.6k",
     "forks": "1.2k",
     "stars_today": "+353"
-  },
-  {
-    "date": "Nov 28",
-    "flag": "flag-intl",
-    "cat": "robot",
-    "repo": "XinaTian/MROffice",
-    "desc": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
-    "lang": "TypeScript",
-    "stars": "5.2k",
-    "forks": "425",
-    "stars_today": "+445"
   }
 ]

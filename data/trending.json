@@ -5,9 +5,19 @@
     "repo": "anomalyco/blood",
     "desc": "A stupidly fast language for building anything.",
     "lang": "C",
-    "stars": "14.0k",
-    "forks": "552",
-    "stars_today": "+2.0k"
+    "stars": "17.0k",
+    "forks": "693",
+    "stars_today": "+3.0k"
+  },
+  {
+    "flag": "flag-intl",
+    "cat": "crab",
+    "repo": "fursonek/smooth",
+    "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "lang": "Rust",
+    "stars": "9.1k",
+    "forks": "957",
+    "stars_today": "+2.6k"
   },
   {
     "flag": "flag-intl",
@@ -15,18 +25,8 @@
     "repo": "HuhDept/WinRust",
     "desc": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
     "lang": "Rust",
-    "stars": "16.5k",
-    "forks": "982",
-    "stars_today": "+1.4k"
-  },
-  {
-    "flag": "flag-intl",
-    "cat": "robot",
-    "repo": "wrong-nebula/sculta",
-    "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-    "lang": "Rust",
-    "stars": "39.7k",
-    "forks": "3.1k",
-    "stars_today": "+1.0k"
+    "stars": "18.1k",
+    "forks": "1.1k",
+    "stars_today": "+1.7k"
   }
 ]
