@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 29",
+    "flag": "flag-intl",
+    "cat": "chart",
+    "repo": "gary23w/f-ck_data_brokers",
+    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "lang": "Python",
+    "stars": "14.1k",
+    "forks": "987",
+    "stars_today": "+1.2k"
+  },
+  {
     "date": "Dec 28",
     "flag": "flag-cn",
     "cat": "robot",
@@ -317,16 +328,5 @@
     "stars": "9.1k",
     "forks": "964",
     "stars_today": "+636"
-  },
-  {
-    "date": "Nov 29",
-    "flag": "flag-intl",
-    "cat": "zap",
-    "repo": "havenicec/google-qr-sms-helper",
-    "desc": "Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback.",
-    "lang": "JavaScript",
-    "stars": "7.6k",
-    "forks": "1.2k",
-    "stars_today": "+353"
   }
 ]
