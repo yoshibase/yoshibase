@@ -5,8 +5,8 @@
     "repo": "anomalyco/blood",
     "desc": "A stupidly fast language for building anything.",
     "lang": "C",
-    "stars": "20.6k",
-    "forks": "869",
+    "stars": "24.2k",
+    "forks": "1.1k",
     "stars_today": "+3.6k"
   },
   {
@@ -15,9 +15,9 @@
     "repo": "fursonek/smooth",
     "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
     "lang": "Rust",
-    "stars": "11.0k",
-    "forks": "1.2k",
-    "stars_today": "+1.8k"
+    "stars": "12.3k",
+    "forks": "1.4k",
+    "stars_today": "+1.3k"
   },
   {
     "flag": "flag-intl",
@@ -25,8 +25,8 @@
     "repo": "anomalyco/bloodshot",
     "desc": "A code-first film studio written in Blood",
     "lang": "C",
-    "stars": "6.1k",
-    "forks": "329",
-    "stars_today": "+1.4k"
+    "stars": "7.0k",
+    "forks": "400",
+    "stars_today": "+877"
   }
 ]

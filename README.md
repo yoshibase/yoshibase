@@ -19,13 +19,13 @@
 <br>
 
 <!--TRENDING_START-->
-<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/anomalyco/blood"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 anomalyco/blood: +3.6k stars since yesterday, 20.6k total. A stupidly fast language for building anything."></a><a href="https://github.com/fursonek/smooth"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 fursonek/smooth: +1.8k stars since yesterday, 11.0k total. A bar, home panel, Start and window switcher for Windows 11, written in Rust"></a><a href="https://github.com/anomalyco/bloodshot"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 anomalyco/bloodshot: +1.4k stars since yesterday, 6.1k total. A code-first film studio written in Blood"></a>
+<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/anomalyco/blood"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 anomalyco/blood: +3.6k stars since yesterday, 24.2k total. A stupidly fast language for building anything."></a><a href="https://github.com/fursonek/smooth"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 fursonek/smooth: +1.3k stars since yesterday, 12.3k total. A bar, home panel, Start and window switcher for Windows 11, written in Rust"></a><a href="https://github.com/anomalyco/bloodshot"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 anomalyco/bloodshot: +877 stars since yesterday, 7.0k total. A code-first film studio written in Blood"></a>
 <!--TRENDING_END-->
 
 <br>
 
 <!--REPO_OF_DAY_START-->
-<a href="https://github.com/gary23w/f-ck_data_brokers"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: gary23w/f-ck_data_brokers — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."></a>
+<a href="https://github.com/future-agi/omega"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: future-agi/omega — Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"></a>
 
 <details>
 <summary><b>Departure log</b> · 30 picks over the last 30 days</summary>
@@ -33,6 +33,7 @@
 
 | Date | Repository | Language | Stars | Gained |
 |:--|:--|:--|--:|--:|
+| Dec 30 | [**future-agi/omega**](https://github.com/future-agi/omega)<br><sub>Next-generation open-source framework for long-running, self-improving autonomous AI agents and…</sub> | TypeScript | 7.8k | +486 |
 | Dec 29 | [**gary23w/f-ck\_data\_brokers**](https://github.com/gary23w/f-ck_data_brokers)<br><sub>f\*ck\_data\_brokers.py is a free, open-source Python script that sends opt-out and deletion reque…</sub> | Python | 14.1k | +1.2k |
 | Dec 28 | [**yetone/alma**](https://github.com/yetone/alma)<br><sub>AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android</sub> | Go | 7.1k | +904 |
 | Dec 27 | [**HuhDept/WinRust**](https://github.com/HuhDept/WinRust)<br><sub>Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk clean…</sub> | Rust | 16.5k | +1.4k |
@@ -62,7 +63,6 @@
 | Dec 3 | [**QuixiAI/nvdriver**](https://github.com/QuixiAI/nvdriver) | Rust | 6.3k | +843 |
 | Dec 2 | [**Eynnzerr/TelemetryCleaner**](https://github.com/Eynnzerr/TelemetryCleaner)<br><sub>基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块</sub> | Kotlin | 5.1k | +376 |
 | Dec 1 | [**patch-gg/pixelfx**](https://github.com/patch-gg/pixelfx)<br><sub>244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your o…</sub> | JavaScript | 10.3k | +317 |
-| Nov 30 | [**ersinkoc/phonebox**](https://github.com/ersinkoc/phonebox)<br><sub>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Li…</sub> | JavaScript | 9.1k | +636 |
 
 </details>
 <!--REPO_OF_DAY_END-->
@@ -84,7 +84,6 @@ GitHub has no trending API, so this page measures velocity itself. Every night a
 
 <img src="assets/generated/board-footer.svg" width="100%" alt="yoshibase — rebuilt nightly by GitHub Actions">
 
-<!-- refreshed daily -->
 <!--SYNCED_AT_START-->
-<!-- synced: 2026-12-29 05:45 UTC -->
+<!-- synced: 2026-12-30 04:45 UTC -->
 <!--SYNCED_AT_END-->
