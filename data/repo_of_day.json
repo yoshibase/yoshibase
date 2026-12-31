@@ -1,5 +1,16 @@
 [
   {
+    "date": "Dec 31",
+    "flag": "flag-intl",
+    "cat": "crab",
+    "repo": "fursonek/smooth",
+    "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "lang": "Rust",
+    "stars": "13.4k",
+    "forks": "1.5k",
+    "stars_today": "+1.1k"
+  },
+  {
     "date": "Dec 30",
     "flag": "flag-us",
     "cat": "robot",
@@ -317,16 +328,5 @@
     "stars": "5.1k",
     "forks": "314",
     "stars_today": "+376"
-  },
-  {
-    "date": "Dec 1",
-    "flag": "flag-us",
-    "cat": "zap",
-    "repo": "patch-gg/pixelfx",
-    "desc": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-    "lang": "JavaScript",
-    "stars": "10.3k",
-    "forks": "1.3k",
-    "stars_today": "+317"
   }
 ]

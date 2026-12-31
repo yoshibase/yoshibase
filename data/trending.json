@@ -5,9 +5,9 @@
     "repo": "anomalyco/blood",
     "desc": "A stupidly fast language for building anything.",
     "lang": "C",
-    "stars": "24.2k",
-    "forks": "1.1k",
-    "stars_today": "+3.6k"
+    "stars": "29.5k",
+    "forks": "1.5k",
+    "stars_today": "+5.3k"
   },
   {
     "flag": "flag-intl",
@@ -15,18 +15,18 @@
     "repo": "fursonek/smooth",
     "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
     "lang": "Rust",
-    "stars": "12.3k",
-    "forks": "1.4k",
-    "stars_today": "+1.3k"
+    "stars": "13.4k",
+    "forks": "1.5k",
+    "stars_today": "+1.1k"
   },
   {
     "flag": "flag-intl",
-    "cat": "zap",
-    "repo": "anomalyco/bloodshot",
-    "desc": "A code-first film studio written in Blood",
-    "lang": "C",
-    "stars": "7.0k",
-    "forks": "400",
-    "stars_today": "+877"
+    "cat": "crab",
+    "repo": "HuhDept/WinRust",
+    "desc": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+    "lang": "Rust",
+    "stars": "21.2k",
+    "forks": "1.3k",
+    "stars_today": "+859"
   }
 ]
