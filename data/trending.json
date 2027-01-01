@@ -5,9 +5,9 @@
     "repo": "anomalyco/blood",
     "desc": "A stupidly fast language for building anything.",
     "lang": "C",
-    "stars": "29.5k",
-    "forks": "1.5k",
-    "stars_today": "+5.3k"
+    "stars": "33.0k",
+    "forks": "1.7k",
+    "stars_today": "+3.5k"
   },
   {
     "flag": "flag-intl",
@@ -15,18 +15,18 @@
     "repo": "fursonek/smooth",
     "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
     "lang": "Rust",
-    "stars": "13.4k",
+    "stars": "14.3k",
     "forks": "1.5k",
-    "stars_today": "+1.1k"
+    "stars_today": "+931"
   },
   {
     "flag": "flag-intl",
-    "cat": "crab",
-    "repo": "HuhDept/WinRust",
-    "desc": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-    "lang": "Rust",
-    "stars": "21.2k",
-    "forks": "1.3k",
-    "stars_today": "+859"
+    "cat": "mobile",
+    "repo": "tiann/iDroid",
+    "desc": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+    "lang": "C++",
+    "stars": "25.0k",
+    "forks": "2.7k",
+    "stars_today": "+715"
   }
 ]

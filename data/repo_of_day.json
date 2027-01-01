@@ -1,5 +1,16 @@
 [
   {
+    "date": "Jan 1",
+    "flag": "flag-intl",
+    "cat": "dna",
+    "repo": "ACE-Music/ACE-Music-V1-Flash",
+    "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "lang": "JavaScript",
+    "stars": "8.9k",
+    "forks": "523",
+    "stars_today": "+275"
+  },
+  {
     "date": "Dec 31",
     "flag": "flag-intl",
     "cat": "crab",
@@ -317,16 +328,5 @@
     "stars": "6.3k",
     "forks": "818",
     "stars_today": "+843"
-  },
-  {
-    "date": "Dec 2",
-    "flag": "flag-intl",
-    "cat": "package",
-    "repo": "Eynnzerr/TelemetryCleaner",
-    "desc": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
-    "lang": "Kotlin",
-    "stars": "5.1k",
-    "forks": "314",
-    "stars_today": "+376"
   }
 ]
