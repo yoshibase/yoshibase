@@ -1,13 +1,12 @@
 <img src="assets/generated/board-header.svg" width="100%" alt="Hasan Ozdemir — Product Engineer. Focus: AI/ML, automation, knowledge management, data processing.">
 
 <br>
-<!-- profile:active -->
 
 <div align="center">
 
-<a href="https://github.com/yoshibase?tab=repositories"><img src="assets/generated/button-repositories.svg" height="40" alt="Repositories"></a>
-<a href="https://github.com/yoshibase"><img src="assets/generated/button-github.svg" height="40" alt="GitHub"></a>&nbsp;
 <a href="https://www.linkedin.com/in/oz1127"><img src="assets/generated/button-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
+<a href="https://github.com/yoshibase"><img src="assets/generated/button-github.svg" height="40" alt="GitHub"></a>&nbsp;
+<a href="https://github.com/yoshibase?tab=repositories"><img src="assets/generated/button-repositories.svg" height="40" alt="Repositories"></a>
 
 <br>
 
@@ -20,13 +19,13 @@
 <br>
 
 <!--TRENDING_START-->
-<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/anomalyco/blood"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 anomalyco/blood: +3.5k stars since yesterday, 33.0k total. A stupidly fast language for building anything."></a><a href="https://github.com/fursonek/smooth"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 fursonek/smooth: +931 stars since yesterday, 14.3k total. A bar, home panel, Start and window switcher for Windows 11, written in Rust"></a><a href="https://github.com/tiann/iDroid"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 tiann/iDroid: +715 stars since yesterday, 25.0k total. Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation."></a>
+<img src="assets/generated/section-trending.svg" width="100%" alt="Trending now — ranked by stars gained since yesterday"><a href="https://github.com/anomalyco/blood"><img src="assets/generated/trending-1.svg" width="100%" alt="#1 anomalyco/blood: +3.2k stars since yesterday, 36.2k total. A stupidly fast language for building anything."></a><a href="https://github.com/fursonek/smooth"><img src="assets/generated/trending-2.svg" width="100%" alt="#2 fursonek/smooth: +1.3k stars since yesterday, 15.7k total. A bar, home panel, Start and window switcher for Windows 11, written in Rust"></a><a href="https://github.com/DeadInternetStudios/wet-pixels"><img src="assets/generated/trending-3.svg" width="100%" alt="#3 DeadInternetStudios/wet-pixels: +1.3k stars since yesterday, 5.4k total. Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i"></a>
 <!--TRENDING_END-->
 
 <br>
 
 <!--REPO_OF_DAY_START-->
-<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: ACE-Music/ACE-Music-V1-Flash — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, Py"></a>
+<a href="https://github.com/zhinea/tinydroid"><img src="assets/generated/today-pick.svg" width="100%" alt="Repo of the day: zhinea/tinydroid — An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."></a>
 
 <details>
 <summary><b>Departure log</b> · 30 picks over the last 30 days</summary>
@@ -34,6 +33,7 @@
 
 | Date | Repository | Language | Stars | Gained |
 |:--|:--|:--|--:|--:|
+| Jan 2 | [**zhinea/tinydroid**](https://github.com/zhinea/tinydroid)<br><sub>An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virt…</sub> | Rust | 5.6k | +1.0k |
 | Jan 1 | [**ACE-Music/ACE-Music-V1-Flash**](https://github.com/ACE-Music/ACE-Music-V1-Flash)<br><sub>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A…</sub> | JavaScript | 8.9k | +275 |
 | Dec 31 | [**fursonek/smooth**](https://github.com/fursonek/smooth)<br><sub>A bar, home panel, Start and window switcher for Windows 11, written in Rust</sub> | Rust | 13.4k | +1.1k |
 | Dec 30 | [**future-agi/omega**](https://github.com/future-agi/omega)<br><sub>Next-generation open-source framework for long-running, self-improving autonomous AI agents and…</sub> | TypeScript | 7.8k | +486 |
@@ -63,7 +63,6 @@
 | Dec 6 | [**janestreet/agent\_skills**](https://github.com/janestreet/agent_skills)<br><sub>Agent skills</sub> | — | 16.8k | +649 |
 | Dec 5 | [**erkamyaman/rust-anything**](https://github.com/erkamyaman/rust-anything)<br><sub>Rewrite your app in Rust, piece by piece, checked against the original at every step. Works wit…</sub> | Rust | 14.1k | +458 |
 | Dec 4 | [**l0ng-ai/openidea**](https://github.com/l0ng-ai/openidea)<br><sub>The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhe…</sub> | TypeScript | 12.6k | +258 |
-| Dec 3 | [**QuixiAI/nvdriver**](https://github.com/QuixiAI/nvdriver) | Rust | 6.3k | +843 |
 
 </details>
 <!--REPO_OF_DAY_END-->
@@ -86,5 +85,5 @@ GitHub has no trending API, so this page measures velocity itself. Every night a
 <img src="assets/generated/board-footer.svg" width="100%" alt="yoshibase — rebuilt nightly by GitHub Actions">
 
 <!--SYNCED_AT_START-->
-<!-- synced: 2027-01-01 05:09 UTC -->
+<!-- synced: 2027-01-02 04:40 UTC -->
 <!--SYNCED_AT_END-->

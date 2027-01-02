@@ -1,5 +1,16 @@
 [
   {
+    "date": "Jan 2",
+    "flag": "flag-intl",
+    "cat": "package",
+    "repo": "zhinea/tinydroid",
+    "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+    "lang": "Rust",
+    "stars": "5.6k",
+    "forks": "567",
+    "stars_today": "+1.0k"
+  },
+  {
     "date": "Jan 1",
     "flag": "flag-intl",
     "cat": "dna",
@@ -317,16 +328,5 @@
     "stars": "12.6k",
     "forks": "1.2k",
     "stars_today": "+258"
-  },
-  {
-    "date": "Dec 3",
-    "flag": "flag-intl",
-    "cat": "package",
-    "repo": "QuixiAI/nvdriver",
-    "desc": "",
-    "lang": "Rust",
-    "stars": "6.3k",
-    "forks": "818",
-    "stars_today": "+843"
   }
 ]

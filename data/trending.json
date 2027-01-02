@@ -5,9 +5,9 @@
     "repo": "anomalyco/blood",
     "desc": "A stupidly fast language for building anything.",
     "lang": "C",
-    "stars": "33.0k",
-    "forks": "1.7k",
-    "stars_today": "+3.5k"
+    "stars": "36.2k",
+    "forks": "1.9k",
+    "stars_today": "+3.2k"
   },
   {
     "flag": "flag-intl",
@@ -15,18 +15,18 @@
     "repo": "fursonek/smooth",
     "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
     "lang": "Rust",
-    "stars": "14.3k",
-    "forks": "1.5k",
-    "stars_today": "+931"
+    "stars": "15.7k",
+    "forks": "1.7k",
+    "stars_today": "+1.3k"
   },
   {
-    "flag": "flag-intl",
-    "cat": "mobile",
-    "repo": "tiann/iDroid",
-    "desc": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-    "lang": "C++",
-    "stars": "25.0k",
-    "forks": "2.7k",
-    "stars_today": "+715"
+    "flag": "flag-us",
+    "cat": "robot",
+    "repo": "DeadInternetStudios/wet-pixels",
+    "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+    "lang": "Python",
+    "stars": "5.4k",
+    "forks": "275",
+    "stars_today": "+1.3k"
   }
 ]
